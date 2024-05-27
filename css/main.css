@@ -1,0 +1,134 @@
+/* CSS reset start */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/* CSS reset end */
+
+.container{
+    display: block;
+    width: 100%;
+    max-width: 1235px;
+    margin: 0 auto;
+}
+
+/* rest CSS */
+.section2{
+    padding: 100px 0;
+}
+
+.section2-wrap-top-h2{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 44px;
+    font-weight: 100;
+    line-height: 150%;
+}
+.section2-wrap-top-p{
+    margin-top: 14px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 150%;
+    color: #979797;
+}
+
+/* cards */
+.section2-wrap-bottom{
+    display: flex;
+    max-width: 1025px;
+    justify-content: space-between;
+    margin: 60px auto 0 auto;
+}
+.section2-wrap-bottom-cards{
+    padding: 32px 20px 31px 20px;
+    text-align: center;
+    max-width: 320px;
+    box-sizing: border-box;
+    cursor: pointer;
+
+}
+.section2-wrap-bottom-cards-div1-img{
+    display: block;
+    width: 60px;
+    height: 60px;
+    margin: auto;
+}
+.section2-wrap-bottom-cards-div2-h5{
+    margin-top: 34px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 150%;
+    color: #000;
+}
+.section2-wrap-bottom-cards-div3-p{
+    margin-top: 25px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
+}
+.section2-wrap-bottom-cards-div4-a{
+    margin-top: 31px;
+    display: inline-block;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 150%;
+    color: #979797;
+    text-decoration: none;
+}
+
+/* animation */
+.section2-wrap-bottom-cards:hover{
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
+    transition: .3s;
+}
+.section2-wrap-bottom-cards:hover .section2-wrap-bottom-cards-div4-a{
+    color: #71C55D;
+}
