@@ -51,7 +51,7 @@ table {
     margin: 0 auto;
 }
 
-/* rest CSS */
+/* rest CSS (CARDS first) */
 .section2{
     padding: 100px 0;
 }
@@ -131,4 +131,176 @@ table {
 }
 .section2-wrap-bottom-cards:hover .section2-wrap-bottom-cards-div4-a{
     color: #71C55D;
+}
+
+/* rest CSS (CARDS second) */
+
+.section4{
+    padding: 100px 0;
+}
+
+.section4-wrap-top-h2{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 44px;
+    font-weight: 100;
+    line-height: 150%;
+}
+.section4-wrap-top-p{
+    margin-top: 14px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 150%;
+    color: #979797;
+}
+
+/* cards */
+
+.section4-wrap-bottom{
+    display: flex;
+    max-width: 1235px;
+    justify-content: space-between;
+    margin: 60px auto 0 auto;
+    flex-wrap: wrap;
+}
+.section4-wrap-bottom-cards{
+    max-width: 290px;
+    padding: 31px 45px 52px 45px;
+    text-align: center;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+.section4-wrap-bottom-cards-div1-img{
+    margin: auto;
+    display: block;
+    height: 58px;
+    width: 54.38px;
+}
+.section4-wrap-bottom-cards-div2-h5{
+    margin-top: 35px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 150%;
+    color: #000;
+}
+.section4-wrap-bottom-cards-div3-p{
+    margin-top: 30px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
+}
+/* animation */
+.section4-wrap-bottom-cards:hover{
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
+    transition: .3s;
+}
+
+/* price-cards */
+
+.section9{
+    padding: 100px 0;
+}
+
+.section9-wrap-top-h2{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 44px;
+    font-weight: 100;
+    line-height: 150%;
+}
+.section9-wrap-top-p{
+    margin-top: 14px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 150%;
+    color: #979797;
+}
+
+/* cards */
+
+.section9-wrap-bottom{
+    display: flex;
+    max-width: 1235px;
+    justify-content: space-between;
+    margin: 60px auto 0 auto;
+    flex-wrap: wrap;
+}
+.section9-wrap-bottom-cards{
+    padding: 37px 54px 32px 30px;
+    max-width: 290px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+/* cards-info */
+
+.section9-wrap-bottom-cards-top-title{
+    margin-top: 37px;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 150%;
+    letter-spacing: 1.4px;
+    color: #000;
+}
+.section9-wrap-bottom-cards-top-price{
+    margin-top: 22px;
+    font-family: "Roboto", sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 150%;
+    color: #000;
+}
+.section9-wrap-bottom-cards-middle-list{
+    text-align: center;
+    margin-top: 46px;
+}
+.section9-wrap-bottom-cards-middle-list-li{
+    margin-top: 16px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #EEE;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 150%;
+    color: #000;
+}
+.section9-wrap-bottom-cards-middle-list-li b{
+    font-weight: 500;
+}
+
+/* buttons */
+.section9-wrap-bottom-cards-bottom{
+    text-align: center;
+}
+.section9-wrap-bottom-cards-bottom-button{
+    display: inline-flex;
+    margin-top: 21px;
+    background-color: #71C55D;
+    color: #fff;
+    padding: 14px 39px;
+    border: none;
+    border-radius: 24px;
+}
+/* animation */
+
+.section9-wrap-bottom-cards:hover{
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
+    transition: .3s;
+}
+.section9-wrap-bottom-cards-bottom-button:hover{
+    box-shadow: 0px 0px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: #55B03F;
+    transition: .3s;
+    cursor: pointer;
 }
