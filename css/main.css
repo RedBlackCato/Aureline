@@ -86,7 +86,8 @@ table {
     max-width: 320px;
     box-sizing: border-box;
     cursor: pointer;
-    border-radius: 10px;
+    border-radius: 0px;
+    transition: 1s;
 }
 .section2-wrap-bottom-cards-div1-img{
     display: block;
@@ -122,15 +123,18 @@ table {
     line-height: 150%;
     color: #979797;
     text-decoration: none;
+    transition: 1s;
 }
 
 /* animation */
 .section2-wrap-bottom-cards:hover{
     box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
+    border-radius: 10px;
     transition: .3s;
 }
 .section2-wrap-bottom-cards:hover .section2-wrap-bottom-cards-div4-a{
     color: #71C55D;
+    transition: .3s
 }
 
 /* rest CSS (CARDS second) */
@@ -171,7 +175,8 @@ table {
     text-align: center;
     box-sizing: border-box;
     cursor: pointer;
-    border-radius: 10px;
+    border-radius: 0px;
+    transition: 1s;
 }
 .section4-wrap-bottom-cards-div1-img{
     margin: auto;
@@ -200,6 +205,7 @@ table {
 /* animation */
 .section4-wrap-bottom-cards:hover{
     box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
+    border-radius: 10px;
     transition: .3s;
 }
 
@@ -302,7 +308,7 @@ table {
 .section9-wrap-bottom-cards:hover{
     box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
     border-radius: 10px;
-    border-left: 10px solid #71C55D;
+    border-left: 8px solid #71C55D;
     transition: .5s;
 }
 .section9-wrap-bottom-cards-bottom-button:hover{
