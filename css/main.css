@@ -42,8 +42,14 @@ table {
 	border-collapse: collapse;
 	border-spacing: 0;
 }
-/* CSS reset end */
 
+/* ----------------    ___   ____  _____ _____     _____  _____   _____   ---------------- */
+/* ----------------   |   | |     |        |      |      |       |        ---------------- */
+/* ----------------   |___| |____ |_____   |      |      |_____  |_____   ---------------- */
+/* ----------------   |\    |           |  |      |            |       |  ---------------- */
+/* ----------------   | \   |____  _____|  |      |_____  _____|  _____|  ---------------- */
+
+/* ---------------------------------------- MAIN ---------------------------------------- */
 .container{
     display: block;
     width: 100%;
@@ -51,7 +57,7 @@ table {
     margin: 0 auto;
 }
 
-/* rest CSS (CARDS first) */
+/* ------------------- Section 2 (First Section With Cards !SECTION!) ------------------- */
 .section2{
     padding: 100px 0;
 }
@@ -73,7 +79,7 @@ table {
     color: #979797;
 }
 
-/* cards */
+/* --------------------- Section 2 (First Section With Cards !CARDS!) --------------------- */
 .section2-wrap-bottom{
     display: flex;
     max-width: 1025px;
@@ -126,7 +132,7 @@ table {
     transition: 1s;
 }
 
-/* animation */
+/* --------------------- Section 2 (First Section With Cards !ANIMATION!) --------------------- */
 .section2-wrap-bottom-cards:hover{
     box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
     border-radius: 10px;
@@ -137,8 +143,7 @@ table {
     transition: .3s
 }
 
-/* rest CSS (CARDS second) */
-
+/* ---------------------- Section 4 (Second Section With Cards !SECTION!) ---------------------- */
 .section4{
     padding: 100px 0;
 }
@@ -160,8 +165,7 @@ table {
     color: #979797;
 }
 
-/* cards */
-
+/* ---------------------- Section 4 (Second Section With Cards !CARDS!) ---------------------- */
 .section4-wrap-bottom{
     display: flex;
     max-width: 1235px;
@@ -202,15 +206,15 @@ table {
     line-height: 150%;
     color: #979797;
 }
-/* animation */
+
+/* ---------------------- Section 4 (Second Section With Cards !ANIMATION!) ---------------------- */
 .section4-wrap-bottom-cards:hover{
     box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
     border-radius: 10px;
     transition: .3s;
 }
 
-/* price-cards */
-
+/* -------------------- Section 9 (Price Fourth Section With Cards !SECTION!) -------------------- */
 .section9{
     padding: 100px 0;
 }
@@ -232,8 +236,7 @@ table {
     color: #979797;
 }
 
-/* cards */
-
+/* -------------------- Section 9 (Price Fourth Section With Cards !CARDS!) -------------------- */
 .section9-wrap-bottom{
     display: flex;
     max-width: 1235px;
@@ -251,8 +254,7 @@ table {
     transition: 1s;
 }
 
-/* cards-info */
-
+/* -------------------- Section 9 (Price Fourth Section With Cards !INFO!) -------------------- */
 .section9-wrap-bottom-cards-top-title{
     margin-top: 37px;
     text-align: left;
@@ -289,7 +291,7 @@ table {
     font-weight: 500;
 }
 
-/* buttons */
+/* -------------------- Section 9 (Price Fourth Section With Cards !BUTTON!) -------------------- */
 .section9-wrap-bottom-cards-bottom{
     text-align: center;
 }
@@ -303,8 +305,7 @@ table {
     border-radius: 24px;
 }
 
-/* animation */
-
+/* -------------------- Section 9 (Price Fourth Section With Cards !ANIMATION!) -------------------- */
 .section9-wrap-bottom-cards:hover{
     box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
     border-radius: 10px;
@@ -317,3 +318,6 @@ table {
     transition: .3s;
     cursor: pointer;
 }
+
+/* -------------------------------------- Section 1 (WRLCOME!) -------------------------------------- */
+
