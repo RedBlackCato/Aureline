@@ -43,11 +43,71 @@ table {
 	border-spacing: 0;
 }
 
+
+
 /* ----------------    ___   ____  _____ _____     _____  _____   _____   ---------------- */
 /* ----------------   |   | |     |        |      |      |       |        ---------------- */
 /* ----------------   |___| |____ |_____   |      |      |_____  |_____   ---------------- */
 /* ----------------   |\    |           |  |      |            |       |  ---------------- */
 /* ----------------   | \   |____  _____|  |      |_____  _____|  _____|  ---------------- */
+
+
+
+/* --------------------------------------------- HEADER --------------------------------------------- */
+.header{
+    padding: 20px 342px 20px 343px;
+    max-height: 40px;
+}
+.header-wrap{
+    justify-content: space-between;
+    text-align: center;
+    display: flex;
+}
+.header-wrap-right-navigation-text{
+    margin-top: 14px;
+    display: block;
+    justify-content: baseline;
+}
+
+.header-wrap-right-navigation-ul-li{
+    justify-content: space-between;
+    text-align: center;
+    display:inline-block;
+}
+
+/* ------------------------------------------ HEADER !TEXT! ------------------------------------------ */
+.header-wrap-right-navigation-ul-li-a{
+    text-decoration: none;
+    color: #979797;
+    padding: 15.5px;
+    transition: 1s;
+}
+.header-wrap-right-navigation-ul-li-a1{
+    text-decoration: none;
+    color: #71C55D;
+    padding: 15.5px;
+    transition: 1s;
+}
+
+/* ---------------------------------------- HEADER !ANIMATION! ---------------------------------------- */
+.header-wrap-right-navigation-ul-li-a:hover{
+    color: #595959;
+    transition: .3s;
+}
+.header-wrap-right-navigation-ul-li-a:active{
+    color: #000;
+    transition: .3s;
+}
+.header-wrap-right-navigation-ul-li-a1:hover{
+    color: #55B03F;
+    transition: .3s;
+}
+.header-wrap-right-navigation-ul-li-a1:active{
+    color: #5da24c;
+    transition: .3s;
+}
+
+
 
 /* ---------------------------------------- MAIN ---------------------------------------- */
 .container{
@@ -56,6 +116,98 @@ table {
     max-width: 1235px;
     margin: 0 auto;
 }
+
+
+
+/* ----------------------------------- Section 1 (Welcome !SECTION!) ----------------------------------- */
+.section1{
+    padding: 58px 0 270px;
+    background-image: url(file:///C:/Users/Oleh/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/HTML/oleh-site/img/hero-bg-1.svg);
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+.section1-wrap-top-h1{
+    text-align: center;
+    font-family: "Philosopher", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 150%;
+    color: #71C55D;
+}
+.section1-wrap-top-p{
+    margin-bottom: 35px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
+}
+
+/* -------------------------------------- Section 1 (Welcome !PNG!) -------------------------------------- */
+.section1-wrap-middle{
+    text-align: center;
+}
+
+/* ------------------------------------- Section 1 (Welcome !BUTTON!) ------------------------------------- */
+.section1-wrap-bottom{
+    text-align: center;
+}
+.section1-wrap-bottom-button{
+    padding: 15px 37px;
+    margin-top: 30px;
+    border-radius: 22.5px;
+    display: inline-flex;
+    background-color: transparent;
+    border: solid;
+    border-color: #71C55D;
+    border-width: 2px;
+    transition: 1s;
+}
+.section1-wrap-bottom-button-a{
+    text-align: center;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    font-family: "Roboto", sans-serif;
+    transition: 1s;
+    color: #71C55D;
+}
+
+/* ------------------------------------- Section 1 (Welcome !UNDERTEXT!) ------------------------------------- */
+.section1-wrap-bottom-icons{
+    display: flex;
+    max-width: 375px;
+    justify-content: space-between;
+    margin: 39px auto 0 auto;
+}
+.section1-wrap-bottom-icons-one{
+    font-family: "Roboto", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #979797;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+/* ------------------------------------- Section 1 (Welcome !ANIMATION!) ------------------------------------- */
+.section1-wrap-bottom-button:hover{
+    background-color: #71C55D;
+    border-width: 0px;
+    box-shadow: 0px 0px 20px 0 rgba(0, 0, 0, 0.22);
+    transition: .3s;
+}
+.section1-wrap-bottom-button:active{
+    background-color: #55B03F;
+    transition: .3s;
+}
+.section1-wrap-bottom-button:hover .section1-wrap-bottom-button-a{
+    color: #fff;
+    transition: .3s;
+}
+
+
 
 /* ------------------- Section 2 (First Section With Cards !SECTION!) ------------------- */
 .section2{
@@ -91,7 +243,6 @@ table {
     text-align: center;
     max-width: 320px;
     box-sizing: border-box;
-    cursor: pointer;
     border-radius: 0px;
     transition: 1s;
 }
@@ -121,6 +272,7 @@ table {
 }
 .section2-wrap-bottom-cards-div4-a{
     margin-top: 31px;
+    cursor: pointer;
     display: inline-block;
     text-align: center;
     font-family: "Roboto", sans-serif;
@@ -141,6 +293,64 @@ table {
 .section2-wrap-bottom-cards:hover .section2-wrap-bottom-cards-div4-a{
     color: #71C55D;
     transition: .3s
+}
+.section2-wrap-bottom-cards .section2-wrap-bottom-cards-div4-a:active{
+    color: #55B03F;
+    transition: .3s
+}
+
+/* ------------------------------------- Section 3 (Mobile PNG !SECTION!) ------------------------------------- */
+.section3{
+    padding: 100px 0 100.59px 0;
+}
+.section3-wrap{
+    margin-left: 283px;
+    display: flex;
+    max-width: 675px;
+    text-align: center;
+}
+
+/* --------------------------------------- Section 3 (Mobile PNG !IMG!) --------------------------------------- */
+.section3-wrap-left-img{
+    max-height: 526.41px;
+    max-width: 255px;
+}
+
+/* --------------------------------------- Section 3 (Mobile PNG !TEXT!) --------------------------------------- */
+.section3-wrap-right{
+    margin: 11px auto 58.41px 25px;
+    text-align: center;
+}
+.section3-wrap-right-top{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 44px;
+    font-weight: 100;
+    line-height: 150%;
+}
+.section3-wrap-right-middle{
+    margin-left: 1px;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
+    max-width: 370px;
+}
+.section3-wrap-right-bottom{
+    margin-left: 17px;
+    max-width: 117px;
+    margin-top: 40px;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 42px;
+    color: #979797;
+}
+.section3-wrap-right-bottom-ul-li{
+    list-style-image: url(file:///C:/Users/Oleh/OneDrive/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%20%D1%81%D1%82%D0%BE%D0%BB/HTML/oleh-site/img/down.png);
 }
 
 /* ---------------------- Section 4 (Second Section With Cards !SECTION!) ---------------------- */
@@ -178,7 +388,6 @@ table {
     padding: 31px 45px 52px 45px;
     text-align: center;
     box-sizing: border-box;
-    cursor: pointer;
     border-radius: 0px;
     transition: 1s;
 }
@@ -194,6 +403,8 @@ table {
     font-family: "Roboto", sans-serif;
     font-size: 14px;
     font-weight: 500;
+    letter-spacing: 1px;
+    
     line-height: 150%;
     color: #000;
 }
@@ -248,7 +459,6 @@ table {
     padding: 37px 54px 32px 30px;
     max-width: 290px;
     box-sizing: border-box;
-    cursor: pointer;
     border-radius: 0px;
     border-left: 2px solid #71C55D;
     transition: 1s;
@@ -313,11 +523,12 @@ table {
     transition: .5s;
 }
 .section9-wrap-bottom-cards-bottom-button:hover{
-    box-shadow: 0px 0px 20px 0 rgba(0, 0, 0, 0.19);
     background-color: #55B03F;
-    transition: .3s;
     cursor: pointer;
+    transition: .3s;
 }
-
-/* -------------------------------------- Section 1 (WELCOME!) -------------------------------------- */
-
+.section9-wrap-bottom-cards-bottom-button:active{
+    background-color: #5da24c;
+    box-shadow: 0px 0px 20px 0 rgba(0, 0, 0, 0.19);
+    transition: .3s;
+}
