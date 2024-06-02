@@ -686,6 +686,7 @@ table {
     padding-bottom: 10px;
     max-width: 320px;
     box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
+    transition: 1s;
 }
 .section10-wrap-bottom-cards-item-img{
     display: block;
@@ -735,4 +736,8 @@ table {
 .section10-wrap-bottom-cards-item-text-link:active{
     color: #5da24c;
     transition: .3s;
+}
+.section10-wrap-bottom-cards-item:hover{
+    transition: .3s;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
 }
