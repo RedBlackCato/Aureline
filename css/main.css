@@ -71,18 +71,19 @@ table {
 .header-wrap{
     justify-content: space-between;
     text-align: center;
+    align-items: center;
     display: flex;
 }
 .header-wrap-right-navigation-text{
-    margin-top: 14px;
+    /* margin-top: 14px; */
     display: block;
     justify-content: baseline;
 }
 
-.header-wrap-right-navigation-ul-li{
+.header-wrap-right-navigation-ul{
     justify-content: space-between;
     text-align: center;
-    display:inline-block;
+    display: flex;
 }
 
 /* ------------------------------------ HEADER !TEXT! ------------------------------------ */
@@ -90,13 +91,21 @@ table {
     text-decoration: none;
     color: #979797;
     padding: 15.5px;
-    transition: 1s;
+    display: inline-block;
+    transition: color 1s;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
 }
-.header-wrap-right-navigation-ul-li-a1{
+.header-wrap-right-navigation-ul-li-a.active{
     text-decoration: none;
+    display: inline-block;
     color: #71C55D;
     padding: 15.5px;
-    transition: 1s;
+    transition: color 1s;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
 }
 
 /* ---------------------------------- HEADER !ANIMATION! ---------------------------------- */
@@ -108,11 +117,11 @@ table {
     color: #000;
     transition: .3s;
 }
-.header-wrap-right-navigation-ul-li-a1:hover{
+.header-wrap-right-navigation-ul-li-a.active:hover{
     color: #55B03F;
     transition: .3s;
 }
-.header-wrap-right-navigation-ul-li-a1:active{
+.header-wrap-right-navigation-ul-li-a.active:active{
     color: #5da24c;
     transition: .3s;
 }
@@ -157,6 +166,7 @@ table {
     color: #71C55D;
 }
 .section1-wrap-top-p{
+    margin-top: -10px;
     margin-bottom: 35px;
     text-align: center;
     font-family: "Roboto", sans-serif;
@@ -338,6 +348,9 @@ table {
 /* ====================================================================================== */
 .section3{
     padding: 100px 0 100.59px 0;
+    background-image: url(file:///C:/Users/Oleh/Desktop/HTML/oleh-site/img/hero-bg-1.svg);
+    background-position: bottom;
+    background-repeat: no-repeat;
 }
 .section3-wrap{
     margin-left: 283px;
@@ -372,11 +385,8 @@ table {
     font-weight: 400;
     line-height: 150%;
     color: #979797;
-    max-width: 370px;
 }
 .section3-wrap-right-bottom{
-    margin-left: 17px;
-    max-width: 117px;
     margin-top: 40px;
     text-align: left;
     font-family: "Roboto", sans-serif;
@@ -386,9 +396,15 @@ table {
     color: #979797;
 }
 .section3-wrap-right-bottom-ul-li{
-    list-style-image: url(file:///C:/Users/Oleh//Desktop/HTML/oleh-site/img/down.png);
+    display: flex;
+    align-items: center;
 }
-
+.section3-wrap-right-bottom-ul-li > img{
+    display: block;
+    width: 6px;
+    height: 13px;
+    margin-right: 21px;
+}
 
 
 /* ====================================================================================== */
@@ -448,7 +464,6 @@ table {
     font-size: 14px;
     font-weight: 500;
     letter-spacing: 1px;
-    
     line-height: 150%;
     color: #000;
 }
@@ -498,6 +513,14 @@ table {
     line-height: 150%;
     color: #979797;
 }
+
+/* ------------------------------ Section 5 (Gallery !IMG!) ------------------------------ */
+.section5-wrap-bottom{
+    margin-top: 60px;
+}
+
+
+
 /* ====================================================================================== */
 /* ====================================================================================== */
 /* ====================================================================================== */
@@ -609,5 +632,107 @@ table {
 .section9-wrap-bottom-cards-bottom-button:active{
     background-color: #5da24c;
     box-shadow: 0px 0px 20px 0 rgba(0, 0, 0, 0.19);
+    transition: .3s;
+}
+
+
+
+/* ====================================================================================== */
+/* ====================================================================================== */
+/* ====================================================================================== */
+/* ---------------- Section 10 (Posts Fifth Section With Cards !SECTION!) ---------------- */
+/* ====================================================================================== */
+/* ====================================================================================== */
+/* ====================================================================================== */
+.section10{
+    padding: 100px 105px;
+}
+
+/* ---------------- Section 10 (Posts Fifth Section With Cards !TITLE!) ---------------- */
+.section10-wrap-top-title{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 44px;
+    font-weight: 100;
+    line-height: 150%;
+}
+.section10-wrap-top-p{
+    margin-top: 14px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 150%;
+    color: #979797;
+}
+
+/* ---------------- Section 10 (Posts Fifth Section With Cards !CARDS!) ---------------- */
+.section10-wrap{
+    max-width: 1025px;
+    display: block;
+    text-align: center;
+    margin: auto;
+}
+.section10-wrap-bottom{
+    margin-top: 60px;
+}
+.section10-wrap-bottom-cards{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* -------------- Section 10 (Posts Fifth Section With Cards !CARDS INFO!) -------------- */
+.section10-wrap-bottom-cards-item{
+    padding-bottom: 10px;
+    max-width: 320px;
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
+}
+.section10-wrap-bottom-cards-item-img{
+    display: block;
+    width: 100%;
+}
+.section10-wrap-bottom-cards-item-p{
+    margin-top: 10px;
+    padding: 0 21px;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
+}
+.section10-wrap-bottom-cards-item-text{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 14px;
+    align-items: center;
+}
+.section10-wrap-bottom-cards-item-text-p2{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 200%;
+    color: #979797;
+}
+.section10-wrap-bottom-cards-item-text-link{
+    text-decoration: none;
+    text-align: right;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 200%;
+    color: #979797;
+    transition: 1s;
+}
+
+/* -------------- Section 10 (Posts Fifth Section With Cards !ANIMATIONS!) -------------- */
+.section10-wrap-bottom-cards-item-text-link:hover{
+    color: #71C55D;
+    transition: .3s;
+}
+.section10-wrap-bottom-cards-item-text-link:active{
+    color: #5da24c;
     transition: .3s;
 }
