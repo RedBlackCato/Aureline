@@ -232,6 +232,7 @@ table {
 }
 .section1-wrap-bottom-button:active{
     background-color: #55B03F;
+    border-color: #55B03F;
     transition: .3s;
 }
 .section1-wrap-bottom-button:hover .section1-wrap-bottom-button-a{
@@ -446,6 +447,7 @@ table {
 .section4-wrap-bottom-cards{
     max-width: 290px;
     padding: 31px 45px 52px 45px;
+    margin-bottom: 30px;
     text-align: center;
     box-sizing: border-box;
     border-radius: 0px;
@@ -516,6 +518,42 @@ table {
 
 /* ------------------------------ Section 5 (Gallery !IMG!) ------------------------------ */
 .section5-wrap-bottom{
+    margin-top: 60px;
+}
+
+
+
+/* ====================================================================================== */
+/* ====================================================================================== */
+/* ====================================================================================== */
+/* ------------------------- Section 7 (Team 4-PNG's !SECTION!)-------------------------- */
+/* ====================================================================================== */
+/* ====================================================================================== */
+/* ====================================================================================== */
+.section7{
+    padding: 100px 0 99px 0;
+}
+
+/* --------------------------- Section 7 (Team 4-PNG's !TEXT!)---------------------------- */
+.section7-wrap-top-h2{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 44px;
+    font-weight: 100;
+    line-height: 150%;
+}
+.section7-wrap-top-p{
+    margin-top: 14px;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 150%;
+    color: #979797;
+}
+
+/* ------------------------- Section 7 (Team 4-PNG's !SLIDERS!)-------------------------- */
+.section7-wrap-bottom{
     margin-top: 60px;
 }
 
