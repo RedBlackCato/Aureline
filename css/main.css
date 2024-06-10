@@ -817,7 +817,6 @@ table {
     padding-bottom: 10px;
     max-width: 320px;
     width: 100%;
-    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
     transition: 1s;
 }
 .section10-wrap-bottom-cards-item-img{
@@ -891,7 +890,6 @@ table {
     text-align: center;
 }
 .section11-wrap-top-button{
-    width: 160px;
     padding: 15px 32px 14px 33px;
     background-color: #71C55D;
     border: none;
@@ -931,12 +929,25 @@ table {
     display: flex;
     margin: auto;
     justify-content: center;
-    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.19);
 }
 .section11-wrap-top-form-input{
-    border: none;
     display: inline-flex;
     width: 380px;
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 150%;
+    color: #979797;
+}
+.section11-wrap-top-form-input::placeholder{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #dddddd;
 }
 
 /* ------------------------------------- ANIMATIONS ------------------------------------- */
@@ -957,11 +968,16 @@ table {
     fill: #49a133 !important;
 }
 .section11-wrap-top-form-input:hover{
-    border-color: #EEEEEE;
+    border-color: #dddddd !important;
     border: solid;
-    border-width: 1px;
+    border-width: 2px;
 }
-
+.section11-wrap-top-form-input:focus-visible{
+    outline: none;
+    border-color: #c0c0c0 !important;
+    border: solid;
+    border-width: 2px;
+}
 /* ====================================================================================== */
 /* ====================================================================================== */
 /* ====================================================================================== */
@@ -1012,6 +1028,10 @@ table {
     .section1-wrap-bottom-icons{
         margin-top: 24px;
     }
+    .section1-wrap-bottom-button:active{
+        background-color: #71C55D;
+        border-color: #71C55D;
+    }
     
     
 
@@ -1029,7 +1049,6 @@ table {
         text-align: center;
         width: 100%;
         max-width: 320px;
-
     }
     .section2-wrap-bottom{
         flex-wrap: wrap;
@@ -1041,6 +1060,9 @@ table {
         margin-bottom: 24px;
         box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
         border-radius: 10px;
+    }
+    .section2-wrap-bottom-cards-div4-a{
+        color: #71C55D;
     }
 
 
@@ -1161,22 +1183,58 @@ table {
     /* ====================================================================================== */
     /* ====================================================================================== */
     /* ====================================================================================== */
-    /* -------------------------------------- SECTION 10 -------------------------------------- */
+    /* ------------------------------------- SECTION 10 ------------------------------------- */
     /* ====================================================================================== */
     /* ====================================================================================== */
     /* ====================================================================================== */
     .section10{
         padding: 80px 35.2px;
     }
-    .section10-wrap-bottom {
+    .section10-wrap-bottom{
         margin-top: 24px;
     }
-    .section10-wrap-bottom-cards {
+    .section10-wrap-bottom-cards{
         flex-wrap: wrap;
         flex-direction: column;
         align-content: center;
     }
-    .section10-wrap-bottom-cards-item {
+    .section10-wrap-bottom-cards-item{
         margin-top: 24px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    }
+    .section10-wrap-bottom-cards-item-text-link{
+        color: #71C55D;
+    }
+
+
+
+    /* ====================================================================================== */
+    /* ====================================================================================== */
+    /* ====================================================================================== */
+    /* ------------------------------------- SECTION 11 ------------------------------------- */
+    /* ====================================================================================== */
+    /* ====================================================================================== */
+    /* ====================================================================================== */
+    .section11{
+        padding: 185px 0 170px 0;
+    }
+    .section11-wrap-bottom{
+        margin-top: 24px;
+    }
+    .section11-wrap-top-button{
+        padding: 8px 16px 8px 16px;
+    }
+    .section11-wrap-top-form{
+        max-width: 320px;
+        width: 100%;
+    }
+    .section11-wrap-top-form-input:focus-visible{
+        outline: none;
+        border-color: #dddddd !important;
+        border: solid;
+        border-width: 2px;
+    }
+    .section11-wrap-top-form-input::placeholder{
+        font-size: 14px;
     }
 }
