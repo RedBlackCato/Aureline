@@ -1011,175 +1011,237 @@ table {
     color: #979797;
 }
 
-/* --------------------------- SECTION 12 (Contact !BOTTOM!) --------------------------- */
+/* 12 */
 .section12-wrap-bottom{
     margin-top: 60px;
     display: flex;
-    flex-direction: column;
-    flex-wrap: wrap;
-    align-content: center;
+    justify-content: center;
 }
 
-/* --------------------------- SECTION 12 (Contact !COMMON!) --------------------------- */
-.section12-wrap-bottom-common{
-    max-width: 613px;
-    width: 100%;
-    display: inline-flex;
-    justify-content: space-between;
-    margin-bottom: 15px;
-    flex-direction: row;
+/* ========================== LEFT SIDE ========================== */
+.section12-wrap-bottom-left{
+    display: block;
+    max-width: 200px;
+    margin-right: 35px;
 }
-.section12-wrap-bottom-common-left{
+
+/* ============================= TOP ============================= */
+/* ========================== FIRST DIV ========================== */
+.section12-wrap-bottom-left-top-first{
     display: flex;
-    justify-content: space-between;
     align-items: center;
 }
-.section12-wrap-bottom-common-left-svg{
+.section12-wrap-bottom-left-top-first-svg{
+    max-width: 24px;
+    width: 100%;
+    margin-right: 24px;
+}
+.section12-wrap-bottom-left-top-first-p{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #000;
+}
+
+/* ========================== SECOND DIV ========================== */
+.section12-wrap-bottom-left-top-second{
+    display: flex;
+    align-items: center;
+    margin-top: 29px;
+}
+.section12-wrap-bottom-left-top-second-svg{
+    max-width: 32px;
+    width: 100%;
     margin-right: 20px;
 }
-.section12-wrap-bottom-common-left-p{
+.section12-wrap-bottom-left-top-second-p{
     text-align: left;
     font-family: "Roboto", sans-serif;
     font-size: 14px;
     font-weight: 400;
     line-height: 150%;
     color: #000;
-    max-width: 135px;
-}
-.section12-wrap-bottom-common-right-form{
-    min-width: 365px;
-    margin-right: 15px;
-    transition: 1s;
-}
-.section12-wrap-bottom-common-right-form-input{
-    padding: 12px 0 12px 15px;
-    width: 100%;
-    text-align: left;
-    font-family: "Roboto", sans-serif;
-    font-size: 14px;
-    font-weight: 400;
-    line-height: 150%;
-    color: #000;
-    border: none;
-    border-left: 2px solid #71C55D;
-    transition: 1s;
 }
 
-/* --------------------------- SECTION 12 (Contact !UNCOMMON!) --------------------------- */
-.section12-wrap-bottom-uncommon{
-    max-width: 630px;
-    width: 100%;
-    display: inline-flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    margin-bottom: 15px;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-content: center;
-}
-.section12-wrap-bottom-uncommon-left{
-    margin-right: 28.5px;
+/* ========================== THIRD DIV ========================== */
+.section12-wrap-bottom-left-top-third{
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    margin-top: 34px;
 }
-.section12-wrap-bottom-uncommon-left-svg{
-    margin-right: 5px;
-}
-.section12-wrap-bottom-uncommon-left-svg circle{
-    transition: 1s;
-}
-.section12-wrap-bottom-uncommon-right-form{
-    min-width: 365px;
-    transition: 1s;
-}
-.section12-wrap-bottom-uncommon-right-form-input{
-    padding: 12px 0 98px 15px;
+.section12-wrap-bottom-left-top-third-svg{
+    max-width: 28px;
     width: 100%;
+    margin-right: 22px;
+}
+.section12-wrap-bottom-left-top-third-p{
     text-align: left;
     font-family: "Roboto", sans-serif;
     font-size: 14px;
     font-weight: 400;
     line-height: 150%;
     color: #000;
-    outline: none;
+}
+/* ==========================  BOTTOM ==========================  */
+.section12-wrap-bottom-left-bottom{
+    margin-top: 29px;
+}
+
+
+.section12-wrap-bottom-right{
+    max-width: 395px;
+    width: 100%;
+    text-align: center;
+}
+.section12-wrap-bottom-right-form{
+    width: 100%;
+}
+.section12-wrap-bottom-right-form-first-input{
+    width: 100%;
+    padding: 12px 0 12px 15px;
     border: none;
-    border-left: 2px solid #71C55D;
+    border-left: solid 1px #71C55D;
+    outline: none;
     transition: 1s;
 }
-
-/* ----------------------------- SECTION 12 (Contact !RARE!) ----------------------------- */
-.section12-wrap-bottom-rare{
-    display: flex;
-    justify-content: flex-end;
-    margin-right: 129.5px;
-
+.section12-wrap-bottom-right-form-first-input::placeholder{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
 }
-.section12-wrap-bottom-rare-button{
-    margin-top: 5px;
+.section12-wrap-bottom-right-form-second-input{
+    width: 100%;
+    padding: 12px 0 12px 15px;
+    border: none;
+    border-left: solid 1px #71C55D;
+    outline: none;
+    transition: 1s;
+}
+.section12-wrap-bottom-right-form-second-input::placeholder{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
+}
+.section12-wrap-bottom-right-form-second{
+    margin-top: 15px;
+}
+.section12-wrap-bottom-right-form-third-input{
+    width: 100%;
+    padding: 12px 0 12px 15px;
+    border: none;
+    border-left: solid 1px #71C55D;
+    outline: none;
+    transition: 1s;
+}
+.section12-wrap-bottom-right-form-third-input::placeholder{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
+}
+.section12-wrap-bottom-right-form-third{
+    margin-top: 15px;
+}
+.section12-wrap-bottom-right-form-fourth-textarea{
+    width: 100%;
+    resize: none;
+    padding: 12px 0 98px 15px;
+    border: none;
+    border-left: solid 1px #71C55D;
+    outline: none;
+    transition: 1s;
+}
+.section12-wrap-bottom-right-form-fourth-textarea::placeholder{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
+}
+.section12-wrap-bottom-right-form-fourth{
+    margin-top: 15px;
+}
+
+.section12-wrap-bottom-right-form-fifth{
+    margin-top: 20px;
+}
+.section12-wrap-bottom-right-form-fifth-button{
     padding: 12px 29px 11px 29px;
+    display: inline-block;
     background-color: #71C55D;
     border: none;
     transition: 1s;
 }
-.section12-wrap-bottom-rare-button-a{
-    text-align: center;
+.section12-wrap-bottom-right-form-fifth-button-a{
+    text-decoration: none;
+    text-align: left;
     font-family: "Roboto", sans-serif;
     font-size: 14px;
     font-weight: 400;
     line-height: 150%;
     color: #fff;
-    text-decoration: none;
+}
+.section12-wrap-bottom-left-bottom-svg circle{
+    transition: 1s;
+}
+
+/* ------------------------------------- ANIMATIONS ------------------------------------- */
+.section12-wrap-bottom-right-form-first-input:hover{
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    border-width: 8px;
+    border-radius: 8px;
+    transition: .3s;
+}
+.section12-wrap-bottom-right-form-second-input:hover{
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    border-width: 8px;
+    border-radius: 8px;
+    transition: .3s;
+}
+.section12-wrap-bottom-right-form-third-input:hover{
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    border-width: 8px;
+    border-radius: 8px;
+    transition: .3s;
+}
+.section12-wrap-bottom-right-form-fourth-textarea:hover{
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    border-width: 8px;
+    border-radius: 8px;
+    transition: .3s;
+}
+.section12-wrap-bottom-right-form-fifth-button:hover{
+    background-color: #55B03F;
+    transition: .3s;
+}
+.section12-wrap-bottom-right-form-fifth-button:active{
+    background-color: #49a133;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    transition: .3s;
+}
+.section12-wrap-bottom-left-bottom-svg:hover circle{
+    fill: #55B03F !important;
+    transition: .3s;
+}
+.section12-wrap-bottom-left-bottom-svg:active circle{
+    fill: #49a133 !important;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    transition: .3s;
 }
 
 /* -------------------------- SECTION 12 (Contact !ANIMATIONS!) -------------------------- */
-.section12-wrap-bottom-common-right-form:hover{
-    margin-right: 23px;
-    min-width: 357px;
-    transition: .3s;
-}
-.section12-wrap-bottom-uncommon-right-form:hover{
-    min-width: 357px;
-    transition: .3s;
-}
-.section12-wrap-bottom-rare-button:hover{
-    background-color: #55B03F;
-    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.19);
-    transition: .3s;
-}
-.section12-wrap-bottom-rare-button:active{
-    background-color: #49a133;
-    transition: .3s;
-}
-.section12-wrap-bottom-uncommon-left-svg:hover circle{
-    transition: .3s;
-    fill: #55B03F !important;
-}
-.section12-wrap-bottom-uncommon-left-svg:active circle{
-    transition: .3s;
-    fill: #49a133 !important;
-}
-.section12-wrap-bottom-common-right-form-input:hover{
-    outline: none;
-    border-left: 8px solid #71C55D;
-    border-radius: 8px;
-    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
-    transition: .3s;
-}
-.section12-wrap-bottom-common-right-form-input:focus-visible{
-    outline: none;
-    transition: .3s;
-}
-.section12-wrap-bottom-uncommon-right-form-input:hover{
-    outline: none;
-    border-left: 8px solid #71C55D;
-    border-radius: 8px;
-    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.06);
-    transition: .3s;
-}
-.section12-wrap-bottom-uncommon-right-form-input:focus-visible{
-    outline: none;
-}
+
 
 /* ====================================================================================== */
 /* ====================================================================================== */
