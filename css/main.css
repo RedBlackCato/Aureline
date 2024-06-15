@@ -1575,6 +1575,9 @@ table {
     
 
     /* right */
+    .section12-wrap-bottom-right{
+        margin-right: 8px;
+    }
     /* first */
     .section12-wrap-bottom-right-form-first{
         margin-top: 8px;
