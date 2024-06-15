@@ -1029,7 +1029,6 @@ table {
 .section12-wrap-bottom-left{
     display: block;
     max-width: 200px;
-    margin-right: 35px;
 }
 
 /* ============================= TOP ============================= */
@@ -1099,6 +1098,7 @@ table {
 
 .section12-wrap-bottom-right{
     max-width: 395px;
+    margin-left: 35px;
     width: 100%;
     text-align: center;
 }
@@ -1107,7 +1107,9 @@ table {
 }
 .section12-wrap-bottom-right-form-first-input{
     width: 100%;
-    padding: 12px 0 12px 15px;
+    box-sizing: border-box;
+    max-width: 364px;
+    padding: 12px 15px 12px 15px;
     border: none;
     border-left: solid 1px #71C55D;
     outline: none;
@@ -1123,7 +1125,9 @@ table {
 }
 .section12-wrap-bottom-right-form-second-input{
     width: 100%;
-    padding: 12px 0 12px 15px;
+    box-sizing: border-box;
+    max-width: 364px;
+    padding: 12px 15px 12px 15px;
     border: none;
     border-left: solid 1px #71C55D;
     outline: none;
@@ -1142,7 +1146,9 @@ table {
 }
 .section12-wrap-bottom-right-form-third-input{
     width: 100%;
-    padding: 12px 0 12px 15px;
+    box-sizing: border-box;
+    max-width: 364px;
+    padding: 12px 15px 12px 15px;
     border: none;
     border-left: solid 1px #71C55D;
     outline: none;
@@ -1160,10 +1166,16 @@ table {
     margin-top: 15px;
 }
 .section12-wrap-bottom-right-form-fourth-textarea{
+    max-width: 364px;
+    box-sizing: border-box;
     width: 100%;
     resize: none;
-    padding: 12px 0 98px 15px;
+    padding: 12px 15px 98px 15px;
     border: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
     border-left: solid 1px #71C55D;
     outline: none;
     transition: 1s;
@@ -1206,24 +1218,28 @@ table {
 /* ------------------------------------- ANIMATIONS ------------------------------------- */
 .section12-wrap-bottom-right-form-first-input:hover{
     box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    width: 100%;
     border-width: 8px;
     border-radius: 8px;
     transition: .3s;
 }
 .section12-wrap-bottom-right-form-second-input:hover{
     box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    width: 100%;
     border-width: 8px;
     border-radius: 8px;
     transition: .3s;
 }
 .section12-wrap-bottom-right-form-third-input:hover{
     box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    width: 100%;
     border-width: 8px;
     border-radius: 8px;
     transition: .3s;
 }
 .section12-wrap-bottom-right-form-fourth-textarea:hover{
     box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+    width: 100%;
     border-width: 8px;
     border-radius: 8px;
     transition: .3s;
@@ -1320,6 +1336,7 @@ table {
         text-align: center;
         width: 100%;
         max-width: 320px;
+        margin: auto;
     }
     .section2-wrap-bottom{
         flex-wrap: wrap;
@@ -1519,12 +1536,14 @@ table {
     /* ====================================================================================== */
     /* ====================================================================================== */
     .section12{
-        padding: 40px 0 60px 0;
+        padding: 40px 8px 60px 8px;
     }
     .section12-wrap-bottom{
         margin: 24px auto 0 auto;
         width: 100%;
         max-width: 360px;
+        flex-wrap: wrap;
+        flex-direction: column-reverse;
     }
 
     /* top */
@@ -1533,36 +1552,35 @@ table {
     }
 
     /* left */
-
     .section12-wrap-bottom-left{
-        margin-right: 8px;
+        margin-top: 24px;
     }
     /* first */
-    .section12-wrap-bottom-left-top-first {
+    .section12-wrap-bottom-left-top-first{
         width: 100%;
         display: flex;
         align-items: center;
         min-width: 170px;
     }
-    .section12-wrap-bottom-left-top-first-svg {
+    .section12-wrap-bottom-left-top-first-svg{
         margin-right: 8px;
     }
     /* second */
-    .section12-wrap-bottom-left-top-second {
+    .section12-wrap-bottom-left-top-second{
         margin-top: 20px;
     }
-    .section12-wrap-bottom-left-top-second-svg {
+    .section12-wrap-bottom-left-top-second-svg{
         margin-right: 8px;
     }
     /* third */
-    .section12-wrap-bottom-left-top-third {
+    .section12-wrap-bottom-left-top-third{
         margin-top: 24px;
     }
-    .section12-wrap-bottom-left-top-third-svg {
+    .section12-wrap-bottom-left-top-third-svg{
         margin-right: 8px;
     }
     /* bottom */
-    .section12-wrap-bottom-left-bottom {
+    .section12-wrap-bottom-left-bottom{
         margin-top: 20px;
         min-width: 180px;
         display: flex;
@@ -1575,41 +1593,51 @@ table {
     
 
     /* right */
+    .section12-wrap-bottom-right{
+        margin-left: 0;
+    }
     /* first */
     .section12-wrap-bottom-right-form-first{
-        margin: 8px 14px 0px 0px;
+        margin: 0;
     }
-    .section12-wrap-bottom-right-form-first-input {
+    .section12-wrap-bottom-right-form-first-input{
         width: 100%;
-        padding: 12px 0 12px 8px;
+        padding: 12px 8px 12px 8px;
+        box-sizing: border-box;
     }
     /* second */
     .section12-wrap-bottom-right-form-second{
-        margin: 8px 14px 0px 0px;
+        margin: 8px auto 0px 0px;
     }
-    .section12-wrap-bottom-right-form-second-input {
+    .section12-wrap-bottom-right-form-second-input{
         width: 100%;
-        padding: 12px 0 12px 8px;
+        padding: 12px 8px 12px 8px;
+        box-sizing: border-box;
     }
     /* third */
     .section12-wrap-bottom-right-form-third{
-        margin: 8px 14px 0px 0px;
+        margin: 8px auto 0px 0px;
     }
-    .section12-wrap-bottom-right-form-third-input {
+    .section12-wrap-bottom-right-form-third-input{
         width: 100%;
-        padding: 12px 0 12px 8px;
+        padding: 12px 8px 12px 8px;
+        box-sizing: border-box;
     }
     /* fourth */
     .section12-wrap-bottom-right-form-fourth{
-        margin: 8px 14px 0px 0px;
+        margin: 8px auto 0px 0px;
     }
-    .section12-wrap-bottom-right-form-fourth-textarea {
+    .section12-wrap-bottom-right-form-fourth-textarea{
         width: 100%;
-        padding: 12px 0 72px 8px;
+        padding: 12px 8px 72px 8px;
+        box-sizing: border-box;
+    }
+    .section12-wrap-bottom-right-form-fourth-textarea::placeholder{
+
     }
     /* fifth */
     .section12-wrap-bottom-right-form-fifth{
-        margin-top: 8px;
+        margin-top: 16px;
     }
     .section12-wrap-bottom-right-form-fifth-button{
         padding: 8px 24px
