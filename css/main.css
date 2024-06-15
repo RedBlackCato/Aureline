@@ -337,6 +337,9 @@ table {
     color: #71C55D;
     transition: .3s
 }
+.section2-wrap-bottom-cards-div4-a:hover{
+    text-decoration: underline #71C55D;
+}
 .section2-wrap-bottom-cards .section2-wrap-bottom-cards-div4-a:active{
     color: #55B03F;
     transition: .3s
@@ -627,7 +630,7 @@ table {
     font-weight: 500;
     line-height: 150%;
     color: #000;
-    transition: 1s;
+    transition: .3s;
 }
 .section8-wrap-cards-bottom-span{
     text-align: center;
@@ -646,6 +649,7 @@ table {
 }
 .section8-wrap-cards-bottom-a:hover{
     font-weight: 700;
+    text-decoration: underline 1.5px;
     transition: .3s;
 }
 
@@ -860,9 +864,12 @@ table {
 }
 
 /* -------------- Section 10 (Posts Fifth Section With Cards !ANIMATIONS!) -------------- */
-.section10-wrap-bottom-cards-item-text-link:hover{
+.section10-wrap-bottom-cards-item:hover .section10-wrap-bottom-cards-item-text-link{
     color: #71C55D;
     transition: .3s;
+}
+.section10-wrap-bottom-cards-item-text-link:hover{
+    text-decoration: underline #71C55D;
 }
 .section10-wrap-bottom-cards-item-text-link:active{
     color: #49a133;
@@ -1240,7 +1247,6 @@ table {
     transition: .3s;
 }
 
-/* -------------------------- SECTION 12 (Contact !ANIMATIONS!) -------------------------- */
 
 
 /* ====================================================================================== */
@@ -1515,37 +1521,138 @@ table {
     .section12{
         padding: 40px 0 60px 0;
     }
+    .section12-wrap-bottom{
+        margin: 24px auto 0 auto;
+        width: 100%;
+        max-width: 360px;
+    }
+
+    /* top */
     .section12-wrap-top-p{
         margin-top: 8px;
     }
-    .section12-wrap-bottom{
-        margin-top: 24px;
-    }
-    .section12-wrap-bottom-common{
-        max-width: 320px;
-        width: 100%;
-        display: inline-flex;
-        justify-content: space-between;
-        margin-bottom: 8px;
-        flex-direction: row;
-    }
-    .section12-wrap-bottom-common-left-svg{
+
+    /* left */
+
+    .section12-wrap-bottom-left{
         margin-right: 8px;
     }
-    .section12-wrap-bottom-common-left-p{
-        text-align: left;
-        font-family: "Roboto", sans-serif;
-        font-size: 12px;
-        font-weight: 300;
-        line-height: 150%;
-        color: #000;
-        max-width: 87px;
+    /* first */
+    .section12-wrap-bottom-left-top-first {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        min-width: 170px;
     }
-    .section12-wrap-bottom-common-right-form{
-        min-width: 206px;
-        margin-right: 20px;
+    .section12-wrap-bottom-left-top-first-svg {
+        margin-right: 8px;
     }
-/* =========================================================== */
-    /* Я не знаю шо тут робити, я шось таке понаписував... */
-/* =========================================================== */
+    /* second */
+    .section12-wrap-bottom-left-top-second {
+        margin-top: 20px;
+    }
+    .section12-wrap-bottom-left-top-second-svg {
+        margin-right: 8px;
+    }
+    /* third */
+    .section12-wrap-bottom-left-top-third {
+        margin-top: 24px;
+    }
+    .section12-wrap-bottom-left-top-third-svg {
+        margin-right: 8px;
+    }
+    /* bottom */
+    .section12-wrap-bottom-left-bottom {
+        margin-top: 20px;
+        min-width: 180px;
+        display: flex;
+    }
+    .section12-wrap-bottom-left-bottom-svg{
+        margin: auto 2.5px
+    }
+    
+    
+    
+
+    /* right */
+    /* first */
+    .section12-wrap-bottom-right-form-first{
+        margin-top: 8px;
+    }
+    .section12-wrap-bottom-right-form-first-input {
+        width: 100%;
+        padding: 12px 0 12px 8px;
+    }
+    /* second */
+    .section12-wrap-bottom-right-form-second{
+        margin-top: 8px;
+    }
+    .section12-wrap-bottom-right-form-second-input {
+        width: 100%;
+        padding: 12px 0 12px 8px;
+    }
+    /* third */
+    .section12-wrap-bottom-right-form-third{
+        margin-top: 8px;
+    }
+    .section12-wrap-bottom-right-form-third-input {
+        width: 100%;
+        padding: 12px 0 12px 8px;
+    }
+    /* fourth */
+    .section12-wrap-bottom-right-form-fourth{
+        margin-top: 8px;
+    }
+    .section12-wrap-bottom-right-form-fourth-textarea {
+        width: 100%;
+        padding: 12px 0 72px 8px;
+    }
+    /* fifth */
+    .section12-wrap-bottom-right-form-fifth{
+        margin-top: 8px;
+    }
+    .section12-wrap-bottom-right-form-fifth-button{
+        padding: 8px 24px
+    }
+    /* input & areas */
+
+    .section12-wrap-bottom-right-form-fourth-textarea{
+        border-width: 5px;
+        border-radius: 5px;
+    }
+    .section12-wrap-bottom-right-form-first-input{
+        border-width: 5px;
+        border-radius: 5px;
+    }
+    .section12-wrap-bottom-right-form-second-input{
+        border-width: 5px;
+        border-radius: 5px;
+    }
+    .section12-wrap-bottom-right-form-third-input{
+        border-width: 5px;
+        border-radius: 5px;
+    }
+
+    /* inputs & areas animations */
+
+    .section12-wrap-bottom-right-form-first-input:hover{
+        border-width: 5px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+        border-radius: 5px;
+    }
+    .section12-wrap-bottom-right-form-second-input:hover{
+        border-width: 5px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+        border-radius: 5px;
+    }
+    .section12-wrap-bottom-right-form-third-input:hover{
+        border-width: 5px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+        border-radius: 5px;
+    }
+    .section12-wrap-bottom-right-form-fourth-textarea:hover{
+        border-width: 5px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
+        border-radius: 5px;
+    }
 }
