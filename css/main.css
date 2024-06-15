@@ -1575,12 +1575,9 @@ table {
     
 
     /* right */
-    .section12-wrap-bottom-right{
-        margin-right: 8px;
-    }
     /* first */
     .section12-wrap-bottom-right-form-first{
-        margin-top: 8px;
+        margin: 8px 14px 0px 0px;
     }
     .section12-wrap-bottom-right-form-first-input {
         width: 100%;
@@ -1588,7 +1585,7 @@ table {
     }
     /* second */
     .section12-wrap-bottom-right-form-second{
-        margin-top: 8px;
+        margin: 8px 14px 0px 0px;
     }
     .section12-wrap-bottom-right-form-second-input {
         width: 100%;
@@ -1596,7 +1593,7 @@ table {
     }
     /* third */
     .section12-wrap-bottom-right-form-third{
-        margin-top: 8px;
+        margin: 8px 14px 0px 0px;
     }
     .section12-wrap-bottom-right-form-third-input {
         width: 100%;
@@ -1604,7 +1601,7 @@ table {
     }
     /* fourth */
     .section12-wrap-bottom-right-form-fourth{
-        margin-top: 8px;
+        margin: 8px 14px 0px 0px;
     }
     .section12-wrap-bottom-right-form-fourth-textarea {
         width: 100%;
