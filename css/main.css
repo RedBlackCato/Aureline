@@ -1268,6 +1268,77 @@ table {
 /* ====================================================================================== */
 /* ====================================================================================== */
 /* ====================================================================================== */
+/* --------------------------------------- FOOTER --------------------------------------- */
+/* ====================================================================================== */
+/* ====================================================================================== */
+/* ====================================================================================== */
+.footer{
+    padding: 63px 0 64px 0;
+    background-color: #000;
+}
+.footer-wrap{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-wrap-left{
+    margin-right: 130px;
+    display: flex;
+    flex-direction: column;
+}
+.footer-wrap-left-top-svg{
+    display: block;
+}
+.footer-wrap-left-top-svg width{
+
+}
+.footer-wrap-left-bottom-p{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #fff;
+    margin-top: 33px;
+}
+.footer-wrap-right{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.footer-wrap-right-ul{
+    min-width: 90px;
+    width: 100%;
+    margin-right: 165px;
+    display: flex;
+    flex-direction: column;
+}
+.footer-wrap-right-ul-h6{
+    margin-bottom: 24;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 150%;
+    letter-spacing: 1.4px;
+    color: #fff;
+}
+.footer-wrap-right-ul-li{
+    display: block;
+    margin-top: 18px;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #fff;
+}
+
+
+
+
+/* ====================================================================================== */
+/* ====================================================================================== */
+/* ====================================================================================== */
 /* ---------------------------- ADAPTIVE SITE (PHONE VERSION) ---------------------------- */
 /* ====================================================================================== */
 /* ====================================================================================== */
@@ -1680,4 +1751,40 @@ table {
         box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.19);
         border-radius: 5px;
     }
+
+    /* footer */
+    .footer{
+        padding: 40px 8px 0px 8px;
+    }
+    .footer-wrap{
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        margin: auto;
+    }
+    .footer-wrap-left{
+        text-align: center;
+        margin: 0 auto;
+        max-width: 290px;
+        width: 100%;
+    }
+    .footer-wrap-left-bottom-p{
+        margin-top: 8px;
+        text-align: left;
+    }
+    .footer-wrap-right{
+        display: grid;
+        grid-template-columns: 160px 160px;
+        grid-column-gap: 0px;
+        grid-row-gap: 24px;
+        margin-top: 24px;
+        text-align: center;
+        margin: 40px auto;
+        max-width: 290px;
+        width: 100%;
+    }
+    .footer-wrap-right-ul{
+        margin: 0;
+    }
+    
 }
