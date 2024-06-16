@@ -1023,51 +1023,53 @@ table {
     margin-top: 60px;
     display: flex;
     justify-content: center;
+    width: 100%;
 }
 
 /* ========================== LEFT SIDE ========================== */
 .section12-wrap-bottom-left{
-    display: block;
-    max-width: 200px;
+    width: 100%;
 }
-
-/* ============================= TOP ============================= */
-/* ========================== FIRST DIV ========================== */
 .section12-wrap-bottom-left-bottom{
-    justify-content: center;
+    justify-content: left;
+    display: flex;
+    justify-content: space-between;
+    display: flex;
+    padding: 0 80px 0 8px;
+    margin-top: 29px;
+}
+.section12-wrap-bottom-left{
+    width: auto;
 }
 .section12-wrap-bottom-left-top-line{
-    justify-content: center;
     display: flex;
     align-items: center;
     margin-top: 40px;
+}
+.section12-wrap-bottom-left-top-p{
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #000;
 }
 .section12-wrap-bottom-left-top-line:first-child{
     margin-top: 0px;
 }
 
 .section12-wrap-bottom-left-top-first-svg{
-    margin-right: 24px;
     width: 50px;
 }
 
 /* ========================== SECOND DIV ========================== */
 .section12-wrap-bottom-left-top-second-svg{
-    margin-right: 20px;
     width: 50px;
 }
 
 /* ========================== THIRD DIV ========================== */
 .section12-wrap-bottom-left-top-third-svg{
-    margin-right: 22px;
     width: 50px;
 }
-/* ==========================  BOTTOM ==========================  */
-.section12-wrap-bottom-left-bottom{
-    margin-top: 29px;
-    justify-content: center;
-}
-
 
 .section12-wrap-bottom-right{
     margin-left: 35px;
@@ -1250,9 +1252,10 @@ table {
     justify-content: space-between;
 }
 .footer-wrap-left{
-    margin-right: 130px;
     display: flex;
     flex-direction: column;
+    max-width: 290px;
+    width: 100%;
 }
 .footer-wrap-left-top-svg{
     display: block;
@@ -1268,13 +1271,11 @@ table {
 }
 .footer-wrap-right{
     display: flex;
-    justify-content: space-between;
-    flex-direction: row;
+    width: calc(100% - 420px);
+    text-align: center;
 }
 .footer-wrap-right-ul{
-    min-width: 90px;
     width: 100%;
-    margin-right: 165px;
     display: flex;
     flex-direction: column;
 }
@@ -1599,6 +1600,7 @@ table {
     }
     .section12-wrap-bottom-left-top-line{
         margin-top: 24px;
+        justify-content: center;
     }
     .section12-wrap-bottom-left-top-first-svg{
         margin-right: 8px;
@@ -1613,8 +1615,7 @@ table {
     
     .section12-wrap-bottom-left-bottom{
         margin-top: 20px;
-        min-width: 180px;
-        display: flex;
+        padding: 0 60px 0 60px;
     }
     .section12-wrap-bottom-left-bottom-svg{
         margin: auto 2.5px
@@ -1723,6 +1724,7 @@ table {
         margin: auto;
     }
     .footer-wrap-left{
+        max-width: none;
         padding: 0 8px;
         box-sizing: border-box;
         text-align: center;
@@ -1744,4 +1746,8 @@ table {
         margin: 24px 0px 0px 0px;
         width: 50%;
     }
+}
+
+header{
+    display: none;
 }
