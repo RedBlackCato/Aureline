@@ -152,7 +152,7 @@ table {
 /* ====================================================================================== */
 .section1{
     padding: 58px 0 270px;
-    background-image: url(file:///C:/Users/Oleh/Desktop/HTML/oleh-site/img/hero-bg-1.svg);
+    background-image: url("../img/hero-bg-1.svg");
     background-position: bottom;
     background-repeat: no-repeat;
 }
@@ -356,7 +356,7 @@ table {
 /* ====================================================================================== */
 .section3{
     padding: 100px 0 100.59px 0;
-    background-image: url(file:///C:/Users/Oleh/Desktop/HTML/oleh-site/img/hero-bg-1.svg);
+    background-image: url("../img/hero-bg-1.svg");
     background-position: bottom;
     background-repeat: no-repeat;
 }
@@ -891,7 +891,7 @@ table {
 /* ====================================================================================== */
 .section11{
     padding: 185px 0 170px 0;
-    background-image: url(file:///C:/Users/Oleh/Desktop/HTML/oleh-site/img/bg.png);
+    background-image: url("../img/bg.png");
     background-position: bottom;
     background-repeat: no-repeat;
     text-align: center;
@@ -1033,72 +1033,45 @@ table {
 
 /* ============================= TOP ============================= */
 /* ========================== FIRST DIV ========================== */
-.section12-wrap-bottom-left-top-first{
+.section12-wrap-bottom-left-bottom{
+    justify-content: center;
+}
+.section12-wrap-bottom-left-top-line{
+    justify-content: center;
     display: flex;
     align-items: center;
+    margin-top: 40px;
 }
+.section12-wrap-bottom-left-top-line:first-child{
+    margin-top: 0px;
+}
+
 .section12-wrap-bottom-left-top-first-svg{
-    max-width: 24px;
-    width: 100%;
     margin-right: 24px;
-}
-.section12-wrap-bottom-left-top-first-p{
-    text-align: left;
-    font-family: "Roboto", sans-serif;
-    font-size: 14px;
-    font-weight: 400;
-    line-height: 150%;
-    color: #000;
+    width: 50px;
 }
 
 /* ========================== SECOND DIV ========================== */
-.section12-wrap-bottom-left-top-second{
-    display: flex;
-    align-items: center;
-    margin-top: 29px;
-}
 .section12-wrap-bottom-left-top-second-svg{
-    max-width: 32px;
-    width: 100%;
     margin-right: 20px;
-}
-.section12-wrap-bottom-left-top-second-p{
-    text-align: left;
-    font-family: "Roboto", sans-serif;
-    font-size: 14px;
-    font-weight: 400;
-    line-height: 150%;
-    color: #000;
+    width: 50px;
 }
 
 /* ========================== THIRD DIV ========================== */
-.section12-wrap-bottom-left-top-third{
-    display: flex;
-    align-items: center;
-    margin-top: 34px;
-}
 .section12-wrap-bottom-left-top-third-svg{
-    max-width: 28px;
-    width: 100%;
     margin-right: 22px;
-}
-.section12-wrap-bottom-left-top-third-p{
-    text-align: left;
-    font-family: "Roboto", sans-serif;
-    font-size: 14px;
-    font-weight: 400;
-    line-height: 150%;
-    color: #000;
+    width: 50px;
 }
 /* ==========================  BOTTOM ==========================  */
 .section12-wrap-bottom-left-bottom{
     margin-top: 29px;
+    justify-content: center;
 }
 
 
 .section12-wrap-bottom-right{
-    max-width: 395px;
     margin-left: 35px;
+    max-width: 395px;
     width: 100%;
     text-align: center;
 }
@@ -1108,7 +1081,6 @@ table {
 .section12-wrap-bottom-right-form-first-input{
     width: 100%;
     box-sizing: border-box;
-    max-width: 364px;
     padding: 12px 15px 12px 15px;
     border: none;
     border-left: solid 1px #71C55D;
@@ -1126,7 +1098,6 @@ table {
 .section12-wrap-bottom-right-form-second-input{
     width: 100%;
     box-sizing: border-box;
-    max-width: 364px;
     padding: 12px 15px 12px 15px;
     border: none;
     border-left: solid 1px #71C55D;
@@ -1147,7 +1118,6 @@ table {
 .section12-wrap-bottom-right-form-third-input{
     width: 100%;
     box-sizing: border-box;
-    max-width: 364px;
     padding: 12px 15px 12px 15px;
     border: none;
     border-left: solid 1px #71C55D;
@@ -1166,7 +1136,6 @@ table {
     margin-top: 15px;
 }
 .section12-wrap-bottom-right-form-fourth-textarea{
-    max-width: 364px;
     box-sizing: border-box;
     width: 100%;
     resize: none;
@@ -1310,7 +1279,7 @@ table {
     flex-direction: column;
 }
 .footer-wrap-right-ul-h6{
-    margin-bottom: 24;
+    margin-bottom: 6px;
     text-align: left;
     font-family: "Roboto", sans-serif;
     font-size: 14px;
@@ -1622,32 +1591,26 @@ table {
     /* left */
     .section12-wrap-bottom-left{
         margin-top: 24px;
-    }
-    /* first */
-    .section12-wrap-bottom-left-top-first{
+        max-width: none;
         width: 100%;
-        display: flex;
-        align-items: center;
-        min-width: 170px;
+    }
+    .section12-wrap-bottom-left-top{
+        text-align: center;
+    }
+    .section12-wrap-bottom-left-top-line{
+        margin-top: 24px;
     }
     .section12-wrap-bottom-left-top-first-svg{
         margin-right: 8px;
     }
-    /* second */
-    .section12-wrap-bottom-left-top-second{
-        margin-top: 20px;
-    }
     .section12-wrap-bottom-left-top-second-svg{
         margin-right: 8px;
-    }
-    /* third */
-    .section12-wrap-bottom-left-top-third{
-        margin-top: 24px;
     }
     .section12-wrap-bottom-left-top-third-svg{
         margin-right: 8px;
     }
     /* bottom */
+    
     .section12-wrap-bottom-left-bottom{
         margin-top: 20px;
         min-width: 180px;
@@ -1760,9 +1723,10 @@ table {
         margin: auto;
     }
     .footer-wrap-left{
+        padding: 0 8px;
+        box-sizing: border-box;
         text-align: center;
         margin: 0 auto;
-        max-width: 290px;
         width: 100%;
     }
     .footer-wrap-left-bottom-p{
@@ -1770,18 +1734,14 @@ table {
         text-align: left;
     }
     .footer-wrap-right{
-        display: grid;
-        grid-template-columns: 160px 160px;
-        grid-column-gap: 0px;
-        grid-row-gap: 24px;
-        margin-top: 24px;
-        text-align: center;
-        margin: 40px auto;
-        max-width: 290px;
+        flex-wrap: wrap;
+        box-sizing: border-box;
         width: 100%;
+        text-align: center;
+        padding: 0px 8px 40px 8px;
     }
     .footer-wrap-right-ul{
-        margin: 0;
+        margin: 24px 0px 0px 0px;
+        width: 50%;
     }
-    
 }
