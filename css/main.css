@@ -1081,6 +1081,12 @@ table {
     width: 100%;
 }
 .section12-wrap-bottom-right-form-first-input{
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #979797;
     width: 100%;
     box-sizing: border-box;
     padding: 12px 15px 12px 15px;
@@ -1749,5 +1755,5 @@ table {
 }
 
 header{
-    display: none;
+    visibility: show;
 }
