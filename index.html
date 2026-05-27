@@ -1,448 +1,148 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aureline</title>
 
-    <title>My Site</title>
-
-        <!-------------------------- Fonts -------------------------->
-
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@700&display=swap" rel="stylesheet">
-
-        <!---------------------- Main CSS File ---------------------->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
 
-        <!-------------------------- HEADER -------------------------->
+    <!-- ===================== HEADER ===================== -->
+    <header id="header">
+        <div class="container">
+            <div class="header-wrap">
+                <a href="#" class="header-logo">
+                    <img src="img/logo.png" alt="Aureline Logo" class="header-logo-img">
+                    <span class="header-logo-name">AURELINE</span>
+                </a>
 
-    <header>
-        <div class="header">
-            <div class="container">
-                <div class="header-wrap">
-                    <div class="header-wrap-left">
-                        <div class="header-wrap-left-navigation">
-                            <a href="" class="header-wrap-left-navigation-a">
-                                <svg width="230" height="40" viewBox="0 0 230 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M84.18 32.36C82.548 32.36 81.168 31.976 80.04 31.208C78.912 30.416 78.06 29.36 77.484 28.04C76.908 26.696 76.62 25.196 76.62 23.54C76.62 21.908 76.908 20.42 77.484 19.076C78.06 17.732 78.888 16.676 79.968 15.908C81.072 15.116 82.356 14.72 83.82 14.72C86.244 14.72 88.044 15.404 89.22 16.772C90.42 18.116 91.02 20.072 91.02 22.64L90.948 24.08H80.04C80.04 26.096 80.472 27.74 81.336 29.012C82.2 30.284 83.388 30.92 84.9 30.92C86.028 30.92 86.976 30.68 87.744 30.2C88.536 29.72 89.268 29 89.94 28.04L90.66 28.58C89.868 29.9 88.944 30.86 87.888 31.46C86.832 32.06 85.596 32.36 84.18 32.36ZM87.6 22.64C87.6 20.528 87.288 18.92 86.664 17.816C86.04 16.712 85.092 16.16 83.82 16.16C83.1 16.16 82.452 16.448 81.876 17.024C81.3 17.576 80.844 18.344 80.508 19.328C80.196 20.312 80.04 21.416 80.04 22.64H87.6ZM95.9663 19.22C95.3903 17.876 94.8383 16.94 94.3103 16.412C93.7823 15.86 93.0863 15.56 92.2223 15.512V14.792C92.3423 14.792 92.5103 14.78 92.7263 14.756C92.9663 14.732 93.2063 14.72 93.4463 14.72C94.7183 14.72 95.8703 15.044 96.9023 15.692C97.9343 16.316 98.8223 17.492 99.5663 19.22L102.806 26.96L107.846 15.08H109.646L102.266 32.36H101.546L95.9663 19.22ZM119.556 32.36C117.924 32.36 116.508 31.976 115.308 31.208C114.108 30.416 113.196 29.348 112.572 28.004C111.948 26.66 111.636 25.172 111.636 23.54C111.636 21.908 111.948 20.42 112.572 19.076C113.196 17.732 114.108 16.676 115.308 15.908C116.508 15.116 117.924 14.72 119.556 14.72C121.188 14.72 122.604 15.116 123.804 15.908C125.004 16.676 125.916 17.732 126.54 19.076C127.164 20.42 127.476 21.908 127.476 23.54C127.476 25.172 127.164 26.66 126.54 28.004C125.916 29.348 125.004 30.416 123.804 31.208C122.604 31.976 121.188 32.36 119.556 32.36ZM119.556 30.92C120.444 30.92 121.224 30.596 121.896 29.948C122.592 29.3 123.12 28.412 123.48 27.284C123.864 26.156 124.056 24.908 124.056 23.54C124.056 22.172 123.864 20.924 123.48 19.796C123.12 18.668 122.592 17.78 121.896 17.132C121.224 16.484 120.444 16.16 119.556 16.16C118.668 16.16 117.876 16.484 117.18 17.132C116.508 17.78 115.98 18.668 115.596 19.796C115.236 20.924 115.056 22.172 115.056 23.54C115.056 24.908 115.236 26.156 115.596 27.284C115.98 28.412 116.508 29.3 117.18 29.948C117.876 30.596 118.668 30.92 119.556 30.92ZM131.841 12.56C131.841 11.336 131.673 10.436 131.337 9.86C131.001 9.26 130.329 8.96 129.321 8.96H128.601V8.24H131.841C132.729 8.24 133.389 8.36 133.821 8.6C134.277 8.816 134.601 9.224 134.793 9.824C134.985 10.424 135.081 11.336 135.081 12.56V32H131.841V12.56ZM146.572 32.36C144.772 32.36 143.296 31.88 142.144 30.92C141.016 29.96 140.452 28.28 140.452 25.88V19.4C140.452 18.176 140.284 17.276 139.948 16.7C139.612 16.1 138.94 15.8 137.932 15.8H137.572V15.08H140.452C141.34 15.08 142 15.2 142.432 15.44C142.888 15.656 143.212 16.064 143.404 16.664C143.596 17.264 143.692 18.176 143.692 19.4V25.88C143.692 27.56 144.064 28.796 144.808 29.588C145.576 30.356 146.524 30.74 147.652 30.74C148.924 30.74 150.124 30.104 151.252 28.832V15.08H154.492V32H152.692L151.432 30.56H151.252C150.748 31.064 150.088 31.496 149.272 31.856C148.48 32.192 147.58 32.36 146.572 32.36ZM164.686 32.36C163.342 32.36 162.286 31.976 161.518 31.208C160.75 30.44 160.366 29.264 160.366 27.68V16.52H157.846V15.08H160.366V11.84L162.166 9.68H163.606V15.08H167.926V16.52H163.606V27.68C163.606 29.84 164.446 30.92 166.126 30.92C166.702 30.92 167.182 30.86 167.566 30.74C167.974 30.62 168.394 30.44 168.826 30.2L169.186 30.92C168.634 31.328 168.022 31.676 167.35 31.964C166.678 32.228 165.79 32.36 164.686 32.36ZM173.754 12.92C173.202 12.92 172.722 12.692 172.314 12.236C171.93 11.78 171.738 11.24 171.738 10.616C171.738 10.112 171.882 9.716 172.17 9.428C172.482 9.14 172.89 8.996 173.394 8.996C173.946 8.996 174.414 9.224 174.798 9.68C175.206 10.136 175.41 10.676 175.41 11.3C175.41 11.804 175.254 12.2 174.942 12.488C174.654 12.776 174.258 12.92 173.754 12.92ZM172.386 19.4C172.386 18.176 172.218 17.276 171.882 16.7C171.546 16.1 170.874 15.8 169.866 15.8H169.146V15.08H172.386C173.274 15.08 173.934 15.2 174.366 15.44C174.822 15.656 175.146 16.064 175.338 16.664C175.53 17.264 175.626 18.176 175.626 19.4V32H172.386V19.4ZM187.653 32.36C186.021 32.36 184.605 31.976 183.405 31.208C182.205 30.416 181.293 29.348 180.669 28.004C180.045 26.66 179.733 25.172 179.733 23.54C179.733 21.908 180.045 20.42 180.669 19.076C181.293 17.732 182.205 16.676 183.405 15.908C184.605 15.116 186.021 14.72 187.653 14.72C189.285 14.72 190.701 15.116 191.901 15.908C193.101 16.676 194.013 17.732 194.637 19.076C195.261 20.42 195.573 21.908 195.573 23.54C195.573 25.172 195.261 26.66 194.637 28.004C194.013 29.348 193.101 30.416 191.901 31.208C190.701 31.976 189.285 32.36 187.653 32.36ZM187.653 30.92C188.541 30.92 189.321 30.596 189.993 29.948C190.689 29.3 191.217 28.412 191.577 27.284C191.961 26.156 192.153 24.908 192.153 23.54C192.153 22.172 191.961 20.924 191.577 19.796C191.217 18.668 190.689 17.78 189.993 17.132C189.321 16.484 188.541 16.16 187.653 16.16C186.765 16.16 185.973 16.484 185.277 17.132C184.605 17.78 184.077 18.668 183.693 19.796C183.333 20.924 183.153 22.172 183.153 23.54C183.153 24.908 183.333 26.156 183.693 27.284C184.077 28.412 184.605 29.3 185.277 29.948C185.973 30.596 186.765 30.92 187.653 30.92ZM200.335 19.4C200.335 18.176 200.167 17.276 199.831 16.7C199.495 16.1 198.823 15.8 197.815 15.8H197.095V15.08H200.335C201.223 15.08 201.895 15.2 202.351 15.44C202.831 15.68 203.179 16.04 203.395 16.52H203.575C204.079 16.016 204.727 15.596 205.519 15.26C206.335 14.9 207.247 14.72 208.255 14.72C210.055 14.72 211.519 15.2 212.647 16.16C213.799 17.12 214.375 18.8 214.375 21.2V32H211.135V21.2C211.135 19.52 210.751 18.296 209.983 17.528C209.239 16.736 208.303 16.34 207.175 16.34C205.903 16.34 204.703 16.976 203.575 18.248V32H200.335V19.4Z" fill="#979797"/>
-                                    <path d="M37.9075 39.9486C32.5357 39.9486 27.1639 40.0878 21.799 39.9082C17.284 39.7691 13.8254 37.5577 11.5513 33.5552C10.5926 31.8698 9.95216 30.0982 9.94803 28.1122C9.94803 27.4818 10.1409 27.3273 10.7331 27.3301C16.2867 27.3482 21.8403 27.3399 27.3995 27.3426C28.584 27.3426 29.7782 27.4359 30.9504 27.415C32.3649 27.39 33.7823 27.3343 35.201 27.3399C37.6334 27.3482 40.0659 27.3232 42.5011 27.3399C46.7145 27.3802 50.1703 29.0294 52.6538 32.4961C54.0521 34.453 54.8648 36.7745 54.9953 39.1846C55.0353 39.8206 54.8245 39.9681 54.2295 39.9653C48.7916 39.9458 43.3482 39.9542 37.913 39.9542L37.9075 39.9486Z" fill="#71C55D"/>
-                                    <path d="M28.252 13.5858C33.5288 13.5858 38.8069 13.5955 44.0837 13.5732C44.7076 13.5732 44.9418 13.7319 44.9101 14.3915C44.7104 18.3593 42.9528 21.4697 39.84 23.8231C37.6003 25.5154 35.0343 26.2655 32.2644 26.2154C21.7783 26.0247 11.2965 26.1514 0.8201 26.1305C0.145183 26.1305 -0.0531599 25.937 0.011577 25.2579C0.452339 20.6444 2.6107 17.2153 6.69739 15.0164C8.6574 13.9615 10.7524 13.608 12.908 13.5885C18.025 13.5426 23.142 13.5732 28.2575 13.5732L28.252 13.5858Z" fill="#4D8AF0"/>
-                                    <path d="M15.5856 2.01656C17.4272 0.821099 19.3914 0.0167003 21.6117 0.0153086C32.4866 0.00510288 43.3615 0 54.2364 0C54.7873 0 55.0105 0.0890684 54.954 0.718114C54.7267 3.24265 53.9099 5.5292 52.3741 7.53741C50.2406 10.3333 47.4459 11.9268 43.9611 12.3054C43.3242 12.3723 42.6842 12.4048 42.0438 12.4028C35.5701 12.4028 29.0964 12.3429 22.6337 12.4306C18.7343 12.4835 14.8364 12.4543 10.9384 12.4877C9.96317 12.496 9.93563 12.4877 10.0128 11.4856C10.1464 9.58713 10.7121 7.74542 11.6656 6.10397C12.6269 4.442 13.9718 3.03965 15.5856 2.01656Z" fill="#F59444"/>
-                                </svg>                                
-                            </a>
-                        </div>
-                    </div>
-                    <div class="header-wrap-right">
-                        <nav class="header-wrap-right-navigation-text">
-                            <ul class="header-wrap-right-navigation-ul">
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a active" href="">
-                                        Home
-                                    </a>
-                                </li>
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a" href="">
-                                        About
-                                    </a>
-                                </li>
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a" href="">
-                                        Features
-                                    </a>
-                                </li>
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a" href="">
-                                        Screenshots
-                                    </a>
-                                </li>
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a" href=""> 
-                                        Team
-                                    </a>    
-                                </li>
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a" href="">
-                                        Pricing
-                                    </a>
-                                </li>
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a" href="">
-                                        Drop down
-                                    </a>
-                                </li>
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a" href="">
-                                        Blog
-                                    </a>
-                                </li>
-                                <li class="header-wrap-right-navigation-ul-li">
-                                    <a class="header-wrap-right-navigation-ul-li-a" href="">
-                                        Contact
-                                    </a>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
-                </div>
+                <nav class="header-nav" id="mainNav">
+                    <ul class="header-nav-ul">
+                        <li><a href="#hero" class="nav-link active">Головна</a></li>
+                        <li><a href="#about" class="nav-link">Про нас</a></li>
+                        <li><a href="#product" class="nav-link">Продукт</a></li>
+                        <li><a href="#values" class="nav-link">Цінності</a></li>
+                        <li><a href="#contact" class="nav-link">Контакт</a></li>
+                    </ul>
+                </nav>
+
+                <a href="#contact" class="header-cta">Замовити</a>
+
+                <button class="burger" id="burger" aria-label="Меню">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
     </header>
 
-        <!--------------------------- MAIN --------------------------->
-
     <main>
-        <!------------------- Section 1 (Welcome) ------------------->
 
-        <section class="section1">
+        <!-- ===================== HERO ===================== -->
+        <section class="section-hero" id="hero">
+            <div class="hero-bg-line hero-bg-line--1"></div>
+            <div class="hero-bg-line hero-bg-line--2"></div>
+            <div class="hero-bg-line hero-bg-line--3"></div>
+
             <div class="container">
-                <div class="section1-wrap">
-                    <div class="section1-wrap-top">
-                        <h1 class="section1-wrap-top-h1">
-                            Welcome to evolution
-                        </h1>
-                        <p class="section1-wrap-top-p">
-                            Elegant Bootstrap Template for Startups, Apps & more...
+                <div class="hero-wrap">
+                    <div class="hero-text reveal">
+                        <p class="hero-eyebrow">Спеціальна кава</p>
+                        <h1 class="hero-h1">Народжена<br><em>на світанку</em></h1>
+                        <p class="hero-desc">
+                            Кожна зернина Aureline вирощена на схилах, де перші промені сонця торкаються полів. Смак, що несе в собі спокій ранку та тепло землі
                         </p>
-                    </div>
-                    <div class="section1-wrap-middle">
-                        <svg class="section1-wrap-middle-svg" width="768" height="398" viewBox="0 0 768 398" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                            <rect width="768" height="398" fill="url(#pattern0_1_88)"/>
-                            <defs>
-                            <pattern id="pattern0_1_88" patternContentUnits="objectBoundingBox" width="1" height="1">
-                            <use xlink:href="#image0_1_88" transform="scale(0.00130208 0.00251256)"/>
-                            </pattern>
-                            <image id="image0_1_88" width="768" height="398" xlink:href="data:image/png;base64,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"/>
-                            </defs>
-                        </svg>
-                    </div>
-                    <div class="section1-wrap-bottom">
-                        <div class="section1-wrap-bottom-button">
-                            <a class="section1-wrap-bottom-button-a" href="">
-                                GET STARTED
-                            </a>
+                        <div class="hero-buttons">
+                            <a href="#product" class="btn btn--primary">Наш продукт</a>
+                            <a href="#about" class="btn btn--ghost">Наша історія</a>
                         </div>
-                        <div class="section1-wrap-bottom-icons">
-                            <div class="section1-wrap-bottom-icons-one">
-                                <svg width="11" height="12" viewBox="0 0 11 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M9.19657 6.34158C9.19027 5.35796 9.67654 4.61665 10.6585 4.07003C10.1093 3.34891 9.2784 2.95229 8.18312 2.87585C7.14607 2.80085 6.01144 3.42967 5.59599 3.42967C5.15694 3.42967 4.15293 2.90181 3.36295 2.90181C1.73262 2.92489 0 4.09311 0 6.46994C0 7.17232 0.140057 7.89777 0.420172 8.64486C0.794707 9.62847 2.14492 12.0385 3.55336 11.9995C4.28984 11.9837 4.81073 11.5207 5.7691 11.5207C6.69914 11.5207 7.18069 11.9995 8.00215 11.9995C9.42318 11.9808 10.6443 9.79 11 8.8035C9.09428 7.97998 9.19657 6.39206 9.19657 6.34158ZM7.54263 1.94271C8.34049 1.07448 8.2681 0.284124 8.24449 0C7.53948 0.0374985 6.72432 0.439887 6.26009 0.934579C5.74864 1.46533 5.44807 2.12155 5.51259 2.86143C6.27425 2.91479 6.96981 2.55567 7.54263 1.94271Z" fill="#979797"/>
-                                </svg>
-                                APP STORE
-                            </div>
-                            <div class="section1-wrap-bottom-icons-one">
-                                <svg width="10" height="12" viewBox="0 0 10 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M10 6.00108C10 6.30008 9.695 6.51508 9.695 6.51508L1.134 11.8181C0.51 12.2271 0 11.9241 0 11.1491V0.852076C0 0.075076 0.51 -0.225924 1.135 0.182076L9.696 5.48708C9.695 5.48708 10 5.70208 10 6.00108Z" fill="#979797"/>
-                                </svg>
-                                GOOGLE PLAY
-                            </div>
-                            <div class="section1-wrap-bottom-icons-one">
-                                <svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M7.19333 1.0719V5.96405H14V0L7.19333 1.0719ZM7.19333 11.9467L14 13V7.03934H7.19333V11.9467ZM0 5.96236H5.7536V1.24971L0 2.15566V5.96236ZM0 10.8799L5.7536 11.7706V7.03934H0V10.8799Z" fill="#979797"/>
-                                </svg>
-                                WINDOWS
-                            </div>
+                    </div>
+
+                    <div class="hero-visual reveal reveal--right">
+                        <div class="hero-visual-ring"></div>
+                        <img src="img/logoBig.png" alt="Aureline" class="hero-visual-logo">
+                        <div class="hero-badge">
+                            <span class="hero-badge-text">Single<br>Origin</span>
                         </div>
                     </div>
                 </div>
             </div>
+
+            <div class="hero-scroll">
+                <span>Гортай</span>
+                <div class="hero-scroll-line"></div>
+            </div>
         </section>
 
-        <!----------- Section 2 (First Section With Cards) ----------->
+        <!-- ===================== MARQUEE ===================== -->
+        <div class="marquee-wrap">
+            <div class="marquee-track">
+                <span>Спеціальна кава</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Single Origin</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Ручний збір</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Натуральне обсмажування</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Спеціальна кава</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Single Origin</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Ручний збір</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Натуральне обсмажування</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <!-- duplicate for seamless loop -->
+                <span>Спеціальна кава</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Single Origin</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Ручний збір</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+                <span>Натуральне обсмажування</span>
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#CE994E"/></svg>
+            </div>
+        </div>
 
-        <section class="section2">
+        <!-- ===================== ABOUT ===================== -->
+        <section class="section-about" id="about">
             <div class="container">
-                <div class="section2-wrap">
-                    <div class="section2-wrap-top">
-                        <h2 class="section2-wrap-top-h2">
-                            Simple Systeme Fordiscount
-                        </h2>
-                        <p class="section2-wrap-top-p">
-                            Integer Cursus Bibendum Augue Ac Cursus
+                <div class="about-wrap">
+                    <div class="about-image reveal">
+                        <div class="about-image-frame">
+                            <img src="img/logoExample.jpg" alt="Aureline продукт" class="about-img">
+                        </div>
+                        <div class="about-image-accent"></div>
+                    </div>
+
+                    <div class="about-text reveal reveal--right">
+                        <p class="section-eyebrow">Наша історія</p>
+                        <h2 class="section-h2">Кава — це більше, ніж напій</h2>
+                        <p class="about-p">
+                            Aureline народилась із любові до тихих ранків і бажання зберегти їх у кожній чашці. Ми обираємо зернини, що вирощені дрібними фермерами з повагою до природи — там, де ще чутно спів птахів і шелест трав
                         </p>
-                    </div>
-                    <div class="section2-wrap-bottom">
-                        <div class="section2-wrap-bottom-cards">
-                            <div class="section2-wrap-bottom-cards-div1">
-                                <img class="section2-wrap-bottom-cards-div1-img" src="img/cloud icon.svg" alt="cloud">
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div2">
-                                <h5 class="section2-wrap-bottom-cards-div2-h5">
-                                    INTRODUCING WHATSAPP
-                                </h5>
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div3">
-                                <p class="section2-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry
-                                </p>
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div4">
-                                <a href="" class="section2-wrap-bottom-cards-div4-a">
-                                    Read More
-                                </a>
-                            </div>
-                        </div>
-                        <div class="section2-wrap-bottom-cards">
-                            <div class="section2-wrap-bottom-cards-div1">
-                                <img class="section2-wrap-bottom-cards-div1-img" src="img/planet.svg" alt="planet">
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div2">
-                                <h5 class="section2-wrap-bottom-cards-div2-h5">
-                                    <b class="section2-wrap-bottom-cards-div2-h5-b">
-                                        USER FRIENDLY INTERFACE
-                                    </b>
-                                </h5>
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div3">
-                                <p class="section2-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the  
-                                        <br>
-                                    printing and typesetting industry
-                                </p>
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div4">
-                                <a href="" class="section2-wrap-bottom-cards-div4-a">
-                                    Read More
-                                </a>
-                            </div>
-                        </div>
-                        <div class="section2-wrap-bottom-cards">
-                            <div class="section2-wrap-bottom-cards-div1">
-                                <img class="section2-wrap-bottom-cards-div1-img" src="img/asteroid.svg" alt="asteroid">                                   
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div2">
-                                <h5 class="section2-wrap-bottom-cards-div2-h5">
-                                    <b class="section2-wrap-bottom-cards-div2-h5-b">
-                                        BUILD THE APP EVERYONE LOVE
-                                    </b>
-                                </h5>
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div3">
-                                <p class="section2-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the 
-                                        <br>
-                                    printing and typesetting industry
-                                </p>
-                            </div>
-                            <div class="section2-wrap-bottom-cards-div4">
-                                <a href="" class="section2-wrap-bottom-cards-div4-a">
-                                    Read More
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!------------------ Section 3 (Mobile PNG) ------------------>
-
-        <section class="section3">
-            <div class="container">
-                <div class="section3-wrap">
-                    <div class="section3-wrap-left">
-                        <img class="section3-wrap-left-img" src="img/phone.png" alt="phone" class="section2-wrap-left-img">
-                    </div>
-                    <div class="section3-wrap-right">
-                        <div class="section3-wrap-right-top">
-                            <h2>
-                                ESTARTUP
-                            </h2>
-                            <h2>
-                                UI Design Mobile
-                            </h2>
-                        </div>
-                        <div class="section3-wrap-right-middle">
-                            <p>
-                                Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat
-                            </p>
-                        </div>
-                        <div class="section3-wrap-right-bottom">
-                            <ul class="section3-wrap-right-bottom-ul">
-                                <li class="section3-wrap-right-bottom-ul-li">
-                                    <img src="img/arrow.png" alt="arrow">
-                                    Creative Design
-                                </li>
-                                <li class="section3-wrap-right-bottom-ul-li">
-                                    <img src="img/arrow.png" alt="arrow">                                                                      
-                                    Retina Ready
-                                </li>
-                                <li class="section3-wrap-right-bottom-ul-li">
-                                    <img src="img/arrow.png" alt="arrow">                                                                      
-                                    Easy To Use
-                                </li>
-                                <li class="section3-wrap-right-bottom-ul-li">
-                                    <img src="img/arrow.png" alt="arrow">                                                                        
-                                    Unlimited Features
-                                </li>
-                                <li class="section3-wrap-right-bottom-ul-li">
-                                    <img src="img/arrow.png" alt="arrow">                                                                       
-                                    Unlimited Features
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!----------- Section 4 (Second Section With Cards) ----------->
-
-        <section class="section4">
-            <div class="container">
-                <div class="section4-wrap">
-                    <div class="section-wrap-top">
-                        <h2 class="section4-wrap-top-h2">
-                            Amazing Features
-                        </h2>
-                        <p class="section4-wrap-top-p">
-                            Integer Cursus Bibendum Augue Ac Cursus
+                        <p class="about-p">
+                            Кожна партія обсмажується вручну малими партіями, щоб зберегти унікальний характер місцевості. Від поля до чашки — ми контролюємо кожен крок
                         </p>
-                    </div>
-
-                    <div class="section4-wrap-bottom">
-                        <div class="section4-wrap-bottom-cards">
-                            <div class="section4-wrap-bottom-cards-div1">
-                                <img class="section4-wrap-bottom-cards-div1-img" src="img/design.svg" alt="paint">
+                        <div class="about-stats">
+                            <div class="about-stat">
+                                <span class="about-stat-num">12+</span>
+                                <span class="about-stat-label">Країн-виробників</span>
                             </div>
-                            <div class="section4-wrap-bottom-cards-div2">
-                                <h5 class="section4-wrap-bottom-cards-div2-h5">
-                                        CREATIVE DESIGN
-                                </h5>
+                            <div class="about-stat">
+                                <span class="about-stat-num">100%</span>
+                                <span class="about-stat-label">Ручний збір</span>
                             </div>
-                            <div class="section4-wrap-bottom-cards-div3">
-                                <p class="section4-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry  
-                                </p>
-                            </div>
-                        </div>
-
-        <!----- Section 4 (Second Section With Cards !FIRST-CARD!) ----->
-
-                        <div class="section4-wrap-bottom-cards">
-                            <div class="section4-wrap-bottom-cards-div1">
-                                <img class="section4-wrap-bottom-cards-div1-img" src="img/vector.svg" alt="vector">
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div2">
-                                <h5 class="section4-wrap-bottom-cards-div2-h5">
-                                        RETINA READY
-                                </h5>
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div3">
-                                <p class="section4-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry  
-                                </p>
-                            </div>
-                        </div>
-
-        <!----- Section 4 (Second Section With Cards !SECOND-CARD!) ----->
-
-                        <div class="section4-wrap-bottom-cards">
-                            <div class="section4-wrap-bottom-cards-div1">
-                                <img class="section4-wrap-bottom-cards-div1-img" src="img/easy use.svg" alt="easy">
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div2">
-                                <h5 class="section4-wrap-bottom-cards-div2-h5">
-                                        EASY TO USE
-                                </h5>
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div3">
-                                <p class="section4-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry  
-                                </p>
-                            </div>
-                        </div>
-
-        <!----- Section 4 (Second Section With Cards !THIRD-CARD!) ----->
-
-                        <div class="section4-wrap-bottom-cards">
-                            <div class="section4-wrap-bottom-cards-div1">
-                                <img class="section4-wrap-bottom-cards-div1-img" src="img/asteroid.svg" alt="asteroid">
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div2">
-                                <h5 class="section4-wrap-bottom-cards-div2-h5">
-                                        FREE UPDATES
-                                </h5>
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div3">
-                                <p class="section4-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry  
-                                </p>
-                            </div>
-                        </div>
-
-        <!----- Section 4 (Second Section With Cards !FOURTH-CARD!) ----->
-                        
-                        <div class="section4-wrap-bottom-cards">
-                            <div class="section4-wrap-bottom-cards-div1">
-                                <img class="section4-wrap-bottom-cards-div1-img" src="img/asteroid.svg" alt="asteroid">
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div2">
-                                <h5 class="section4-wrap-bottom-cards-div2-h5">
-                                        FREE UPDATES
-                                </h5>
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div3">
-                                <p class="section4-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry  
-                                </p>
-                            </div>
-                        </div>
-
-        <!----- Section 4 (Second Section With Cards !FIFTH-CARD!) ----->
-                        
-                        <div class="section4-wrap-bottom-cards">
-                            <div class="section4-wrap-bottom-cards-div1">
-                                <img class="section4-wrap-bottom-cards-div1-img" src="img/app-store.svg" alt="cloud2">
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div2">
-                                <h5 class="section4-wrap-bottom-cards-div2-h5">
-                                        APP STORE SUPPORT
-                                </h5>
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div3">
-                                <p class="section4-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry  
-                                </p>
-                            </div>
-                        </div>
-
-        <!----- Section 4 (Second Section With Cards !SIXTH-CARD!) ----->
-
-                        <div class="section4-wrap-bottom-cards">
-                            <div class="section4-wrap-bottom-cards-div1">
-                                <img class="section4-wrap-bottom-cards-div1-img" src="img/pixel perfect.svg" alt="pixel">
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div2">
-                                <h5 class="section4-wrap-bottom-cards-div2-h5">
-                                        PERFECT PIXEL
-                                </h5>
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div3">
-                                <p class="section4-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry  
-                                </p>
-                            </div>
-                        </div>
-
-        <!----- Section 4 (Second Section With Cards !SEVENTH-CARD!) ----->
-
-                        <div class="section4-wrap-bottom-cards">
-                            <div class="section4-wrap-bottom-cards-div1">
-                                <img class="section4-wrap-bottom-cards-div1-img" src="img/code.svg" alt="code">
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div2">
-                                <h5 class="section4-wrap-bottom-cards-div2-h5">
-                                        CLEAN CODES
-                                </h5>
-                            </div>
-                            <div class="section4-wrap-bottom-cards-div3">
-                                <p class="section4-wrap-bottom-cards-div3-p">
-                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry  
-                                </p>
+                            <div class="about-stat">
+                                <span class="about-stat-num">4★</span>
+                                <span class="about-stat-label">SCA Score</span>
                             </div>
                         </div>
                     </div>
@@ -450,505 +150,175 @@
             </div>
         </section>
 
-        <!-------------------- Section 5 (Gallery) -------------------->
-    
-        <section class="section5">
+        <!-- ===================== PRODUCT ===================== -->
+        <section class="section-product" id="product">
             <div class="container">
-                <div class="section5-wrap">
-                    <div class="section5-wrap-top">
-                        <h2 class="section5-wrap-top-h2">
-                            App Gallery
-                        </h2>
-                        <p class="section5-wrap-top-p">
-                            Integer Cursus Bibendum Augue Ac Cursus
-                        </p>
+                <div class="section-header reveal">
+                    <p class="section-eyebrow">Наш продукт</p>
+                    <h2 class="section-h2">Обрана з любов'ю,<br><em>обсмажена з душею</em></h2>
+                </div>
+
+                <div class="product-grid">
+                    <div class="product-card reveal">
+                        <div class="product-card-img-wrap">
+                            <img src="img/logoExampleStart.jpg" alt="Aureline упаковка" class="product-card-img">
+                            <div class="product-card-tag">Новинка</div>
+                        </div>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Aureline Dawn</h3>
+                            <p class="product-card-origin">Ефіопія · Yirgacheffe</p>
+                            <p class="product-card-desc">Яскраві ноти жасмину, стиглого персика та соковитої чорниці. Легке тіло з ніжною текстурою, стійке солодке завершення</p>
+                            <div class="product-card-footer">
+                                <span class="product-card-price">480 ₴ / 250г</span>
+                                <a href="#contact" class="btn btn--small">Замовити</a>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="section5-wrap-bottom">
-                        <img class="section5-wrap-bottom-img" src="img/gallery.png" alt="gallery">
+                    <div class="product-card product-card--featured reveal reveal--up">
+                        <div class="product-card-img-wrap">
+                            <img src="img/logoExample.jpg" alt="Aureline набір" class="product-card-img">
+                            <div class="product-card-tag product-card-tag--gold">Хіт</div>
+                        </div>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Aureline Horizon</h3>
+                            <p class="product-card-origin">Колумбія · Huila</p>
+                            <p class="product-card-desc">Карамель, коричневий цукор, молочний шоколад. Збалансоване тіло, оксамитовий фініш</p>
+                            <div class="product-card-footer">
+                                <span class="product-card-price">520 ₴ / 250г</span>
+                                <a href="#contact" class="btn btn--small">Замовити</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal reveal--right">
+                        <div class="product-card-img-wrap">
+                            <img src="img/logoExampleStart.jpg" alt="Aureline кава" class="product-card-img">
+                            <div class="product-card-tag">Seasonal</div>
+                        </div>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Aureline Dusk</h3>
+                            <p class="product-card-origin">Кенія · Kirinyaga</p>
+                            <p class="product-card-desc">Червоні смородини, грейпфрут та коричневий цукор. Яскрава кислотність, тривале завершення</p>
+                            <div class="product-card-footer">
+                                <span class="product-card-price">560 ₴ / 250г</span>
+                                <a href="#contact" class="btn btn--small">Замовити</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!--------------------- Section 6 (Video) --------------------->
-    
-        <section class="section6">
-            <div class="section6-wrap">
-                <video width="100%" height="500" controls>
-                    <source src="movie.mp4" type="video/mp4">
-                    <source src="movie.ogg" type="video/ogg">
-                    Your browser does not support the video tag.
-                  </video>
-            </div>
-        </section>
-
-        <!----------------- Section 7 (Team 4-PNG's) ----------------->
-
-        <section class="section7">
+        <!-- ===================== VALUES ===================== -->
+        <section class="section-values" id="values">
             <div class="container">
-                <div class="section7-wrap">
-                    <div class="section7-wrap-top">
-                        <h2 class="section7-wrap-top-h2">
-                            Team Member
-                        </h2>
-                        <p class="section7-wrap-top-p">
-                            Integer Cursus Bibendum Augue Ac Cursus
-                        </p>
-                    </div>
-
-                    <div class="section7-wrap-bottom">
-                        <img class="section7-wrap-bottom-img" src="img/team-01.png" alt="team-01">
-                        <img class="section7-wrap-bottom-img" src="img/team-02.png" alt="team-02">
-                        <img class="section7-wrap-bottom-img" src="img/team-03.png" alt="team-03">
-                        <img class="section7-wrap-bottom-img" src="img/team-04.png" alt="team-04">
-                    </div>
+                <div class="section-header reveal">
+                    <p class="section-eyebrow">Наші цінності</p>
+                    <h2 class="section-h2">Що стоїть за<br><em>кожною чашкою</em></h2>
                 </div>
-            </div>
-        </section>
 
-        <!------ Section 8 (Quotation Third Section With Cards) ------>
-
-        <section class="section8">
-            <div class="container">
-                <div class="section8-wrap">
-                    <div class="section8-wrap-cards">
-                        <div class="section8-wrap-cards-imgs">
-                            <img class="section8-wrap-cards-imgs-1" src="img/quotes.png" alt="Quote-1">
-                        </div>
-                        <h2 class="section8-wrap-cards-h2">
-                            Our Users Speack Volumes Us
-                        </h2>
-                        <p class="section8-wrap-cards-p">
-                            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries.
-                        </p>
-                        <div class="section8-wrap-cards-bottom">
-                            <a class="section8-wrap-cards-bottom-a" href="">
-                                Jacob Jones
-                            </a>
-                            <span class="section8-wrap-cards-bottom-span">
-                                manager
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-------- Section 9 (Price Fourth Section With Cards) -------->
-
-        <section class="section9">
-            <div class="container">
-                <div class="section9-wrap">
-                    <div class="section9-wrap-top">
-                        <h2 class="section9-wrap-top-h2">
-                            Meet With Price
-                        </h2>
-                        <p class="section9-wrap-top-p">
-                            Integer Cursus Bibendum Augue Ac Cursus
-                        </p>
-                    </div>
-
-                    <div class="section9-wrap-bottom">
-                        <div class="section9-wrap-bottom-cards">
-                            <div class="section9-wrap-bottom-cards-top">
-                                <h6 class="section9-wrap-bottom-cards-top-title">
-                                    Basic
-                                </h6>
-                                <span class="section9-wrap-bottom-cards-top-price">
-                                    $29
-                                </span>
-                            </div>
-
-                            <div class="section9-wrap-bottom-cards-middle">
-                                <ul class="section9-wrap-bottom-cards-middle-list">
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>4 gb</b> Ram
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>7/24</b> Tech Support
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>40 gb</b> SSD Cloud Storage
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        Monthly Backups
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        Palo Protection
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <div class="section9-wrap-bottom-cards-bottom">
-                                <button class="section9-wrap-bottom-cards-bottom-button">
-                                    <svg class="section9-wrap-bottom-cards-bottom-button-svg" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M14.7112 1.78033C14.7782 1.81484 14.8368 1.8649 14.8824 1.92667C14.9308 1.98569 14.9657 2.05545 14.9844 2.13064C15.003 2.20583 15.005 2.28447 14.9901 2.36057L13.4235 8.9967C13.3967 9.10997 13.3335 9.21024 13.2444 9.28083C13.1554 9.35141 13.0458 9.38806 12.934 9.38466H5.37997L4.20012 10.4056C4.17231 10.4568 4.15762 10.5146 4.15747 10.5734C4.15732 10.6322 4.17173 10.6901 4.19929 10.7414C4.22685 10.7927 4.26664 10.8357 4.31481 10.8663C4.36298 10.8969 4.4179 10.9141 4.47428 10.9161H12.7234C12.8533 10.9161 12.9778 10.9699 13.0696 11.0656C13.1614 11.1613 13.213 11.2912 13.213 11.4265C13.213 11.5619 13.1614 11.6918 13.0696 11.7875C12.9778 11.8832 12.8533 11.937 12.7234 11.937H4.55261C4.34278 11.9478 4.13343 11.9073 3.94131 11.8187C3.74919 11.73 3.57963 11.5957 3.44619 11.4265C3.25988 11.1788 3.16192 10.8713 3.16906 10.5565C3.17621 10.2418 3.28801 9.93943 3.48536 9.70116L3.549 9.63479L4.34699 8.95076L2.10479 1.56424L0.34725 1.00272C0.222604 0.962782 0.118278 0.872849 0.0572231 0.752705C-0.00383129 0.632562 -0.016613 0.492049 0.02169 0.362079C0.059993 0.232109 0.146243 0.123328 0.261466 0.0596661C0.318519 0.028144 0.380967 0.00864779 0.445246 0.00229065C0.509524 -0.00406649 0.574375 0.00284001 0.636093 0.0226157L2.64331 0.66581C2.71884 0.689844 2.78767 0.732572 2.84393 0.790349C2.9002 0.848126 2.94222 0.919238 2.96642 0.997616L3.18672 1.72759H14.4957C14.5704 1.72778 14.6442 1.74582 14.7112 1.78033ZM5.2869 15C5.96284 15 6.51081 14.4286 6.51081 13.7238C6.51081 13.019 5.96284 12.4476 5.2869 12.4476C4.61095 12.4476 4.06299 13.019 4.06299 13.7238C4.06299 14.4286 4.61095 15 5.2869 15ZM11.6513 15C12.3273 15 12.8752 14.4286 12.8752 13.7238C12.8752 13.019 12.3273 12.4476 11.6513 12.4476C10.9754 12.4476 10.4274 13.019 10.4274 13.7238C10.4274 14.4286 10.9754 15 11.6513 15Z" fill="white"/>
-                                    </svg>
-                                    Buy now
-                                </button>
-                            </div>
-                        </div>
-
-                        <div class="section9-wrap-bottom-cards">
-                            <div class="section9-wrap-bottom-cards-top">
-                                <h6 class="section9-wrap-bottom-cards-top-title">
-                                    PERSONAL
-                                </h6>
-                                <span class="section9-wrap-bottom-cards-top-price">
-                                    $49
-                                </span>
-                            </div>
-
-                            <div class="section9-wrap-bottom-cards-middle">
-                                <ul class="section9-wrap-bottom-cards-middle-list">
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>16 gb</b> Ram
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>7/24</b> Tech Support
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>80 gb</b> SSD Cloud Storage
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        Monthly Backups
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        Palo Protection
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <div class="section9-wrap-bottom-cards-bottom">
-                                <button class="section9-wrap-bottom-cards-bottom-button">
-                                    <svg class="section9-wrap-bottom-cards-bottom-button-svg" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M14.7112 1.78033C14.7782 1.81484 14.8368 1.8649 14.8824 1.92667C14.9308 1.98569 14.9657 2.05545 14.9844 2.13064C15.003 2.20583 15.005 2.28447 14.9901 2.36057L13.4235 8.9967C13.3967 9.10997 13.3335 9.21024 13.2444 9.28083C13.1554 9.35141 13.0458 9.38806 12.934 9.38466H5.37997L4.20012 10.4056C4.17231 10.4568 4.15762 10.5146 4.15747 10.5734C4.15732 10.6322 4.17173 10.6901 4.19929 10.7414C4.22685 10.7927 4.26664 10.8357 4.31481 10.8663C4.36298 10.8969 4.4179 10.9141 4.47428 10.9161H12.7234C12.8533 10.9161 12.9778 10.9699 13.0696 11.0656C13.1614 11.1613 13.213 11.2912 13.213 11.4265C13.213 11.5619 13.1614 11.6918 13.0696 11.7875C12.9778 11.8832 12.8533 11.937 12.7234 11.937H4.55261C4.34278 11.9478 4.13343 11.9073 3.94131 11.8187C3.74919 11.73 3.57963 11.5957 3.44619 11.4265C3.25988 11.1788 3.16192 10.8713 3.16906 10.5565C3.17621 10.2418 3.28801 9.93943 3.48536 9.70116L3.549 9.63479L4.34699 8.95076L2.10479 1.56424L0.34725 1.00272C0.222604 0.962782 0.118278 0.872849 0.0572231 0.752705C-0.00383129 0.632562 -0.016613 0.492049 0.02169 0.362079C0.059993 0.232109 0.146243 0.123328 0.261466 0.0596661C0.318519 0.028144 0.380967 0.00864779 0.445246 0.00229065C0.509524 -0.00406649 0.574375 0.00284001 0.636093 0.0226157L2.64331 0.66581C2.71884 0.689844 2.78767 0.732572 2.84393 0.790349C2.9002 0.848126 2.94222 0.919238 2.96642 0.997616L3.18672 1.72759H14.4957C14.5704 1.72778 14.6442 1.74582 14.7112 1.78033ZM5.2869 15C5.96284 15 6.51081 14.4286 6.51081 13.7238C6.51081 13.019 5.96284 12.4476 5.2869 12.4476C4.61095 12.4476 4.06299 13.019 4.06299 13.7238C4.06299 14.4286 4.61095 15 5.2869 15ZM11.6513 15C12.3273 15 12.8752 14.4286 12.8752 13.7238C12.8752 13.019 12.3273 12.4476 11.6513 12.4476C10.9754 12.4476 10.4274 13.019 10.4274 13.7238C10.4274 14.4286 10.9754 15 11.6513 15Z" fill="white"/>
-                                    </svg>
-                                    
-                                    Buy now
-                                </button>
-                            </div>
-                        </div>
-
-                        <div class="section9-wrap-bottom-cards">
-                            <div class="section9-wrap-bottom-cards-top">
-                                <h6 class="section9-wrap-bottom-cards-top-title">
-                                    BUSINESS
-                                </h6>
-                                <span class="section9-wrap-bottom-cards-top-price">
-                                    $89
-                                </span>
-                            </div>
-
-                            <div class="section9-wrap-bottom-cards-middle">
-                                <ul class="section9-wrap-bottom-cards-middle-list">
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>64 gb</b> Ram
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>7/24</b> Tech Support
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>200 gb</b> SSD Cloud Storage
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        Monthly Backups
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        Palo Protection
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <div class="section9-wrap-bottom-cards-bottom">
-                                <button class="section9-wrap-bottom-cards-bottom-button">
-                                    <svg class="section9-wrap-bottom-cards-bottom-button-svg" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M14.7112 1.78033C14.7782 1.81484 14.8368 1.8649 14.8824 1.92667C14.9308 1.98569 14.9657 2.05545 14.9844 2.13064C15.003 2.20583 15.005 2.28447 14.9901 2.36057L13.4235 8.9967C13.3967 9.10997 13.3335 9.21024 13.2444 9.28083C13.1554 9.35141 13.0458 9.38806 12.934 9.38466H5.37997L4.20012 10.4056C4.17231 10.4568 4.15762 10.5146 4.15747 10.5734C4.15732 10.6322 4.17173 10.6901 4.19929 10.7414C4.22685 10.7927 4.26664 10.8357 4.31481 10.8663C4.36298 10.8969 4.4179 10.9141 4.47428 10.9161H12.7234C12.8533 10.9161 12.9778 10.9699 13.0696 11.0656C13.1614 11.1613 13.213 11.2912 13.213 11.4265C13.213 11.5619 13.1614 11.6918 13.0696 11.7875C12.9778 11.8832 12.8533 11.937 12.7234 11.937H4.55261C4.34278 11.9478 4.13343 11.9073 3.94131 11.8187C3.74919 11.73 3.57963 11.5957 3.44619 11.4265C3.25988 11.1788 3.16192 10.8713 3.16906 10.5565C3.17621 10.2418 3.28801 9.93943 3.48536 9.70116L3.549 9.63479L4.34699 8.95076L2.10479 1.56424L0.34725 1.00272C0.222604 0.962782 0.118278 0.872849 0.0572231 0.752705C-0.00383129 0.632562 -0.016613 0.492049 0.02169 0.362079C0.059993 0.232109 0.146243 0.123328 0.261466 0.0596661C0.318519 0.028144 0.380967 0.00864779 0.445246 0.00229065C0.509524 -0.00406649 0.574375 0.00284001 0.636093 0.0226157L2.64331 0.66581C2.71884 0.689844 2.78767 0.732572 2.84393 0.790349C2.9002 0.848126 2.94222 0.919238 2.96642 0.997616L3.18672 1.72759H14.4957C14.5704 1.72778 14.6442 1.74582 14.7112 1.78033ZM5.2869 15C5.96284 15 6.51081 14.4286 6.51081 13.7238C6.51081 13.019 5.96284 12.4476 5.2869 12.4476C4.61095 12.4476 4.06299 13.019 4.06299 13.7238C4.06299 14.4286 4.61095 15 5.2869 15ZM11.6513 15C12.3273 15 12.8752 14.4286 12.8752 13.7238C12.8752 13.019 12.3273 12.4476 11.6513 12.4476C10.9754 12.4476 10.4274 13.019 10.4274 13.7238C10.4274 14.4286 10.9754 15 11.6513 15Z" fill="white"/>
-                                    </svg>
-                                    
-                                    Buy now
-                                </button>
-                            </div>
-                        </div>
-
-                        <div class="section9-wrap-bottom-cards">
-                            <div class="section9-wrap-bottom-cards-top">
-                                <h6 class="section9-wrap-bottom-cards-top-title">
-                                    PROFEESIONAL
-                                </h6>
-                                <span class="section9-wrap-bottom-cards-top-price">
-                                    $129
-                                </span>
-                            </div>
-
-                            <div class="section9-wrap-bottom-cards-middle">
-                                <ul class="section9-wrap-bottom-cards-middle-list">
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>256 gb</b> Ram
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>7/24</b> Tech Support
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        <b>800 gb</b> SSD Cloud Storage
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        Monthly Backups
-                                    </li>
-                                    <li class="section9-wrap-bottom-cards-middle-list-li">
-                                        Palo Protection
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <div class="section9-wrap-bottom-cards-bottom">
-                                <button class="section9-wrap-bottom-cards-bottom-button">
-                                    <svg class="section9-wrap-bottom-cards-bottom-button-svg" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M14.7112 1.78033C14.7782 1.81484 14.8368 1.8649 14.8824 1.92667C14.9308 1.98569 14.9657 2.05545 14.9844 2.13064C15.003 2.20583 15.005 2.28447 14.9901 2.36057L13.4235 8.9967C13.3967 9.10997 13.3335 9.21024 13.2444 9.28083C13.1554 9.35141 13.0458 9.38806 12.934 9.38466H5.37997L4.20012 10.4056C4.17231 10.4568 4.15762 10.5146 4.15747 10.5734C4.15732 10.6322 4.17173 10.6901 4.19929 10.7414C4.22685 10.7927 4.26664 10.8357 4.31481 10.8663C4.36298 10.8969 4.4179 10.9141 4.47428 10.9161H12.7234C12.8533 10.9161 12.9778 10.9699 13.0696 11.0656C13.1614 11.1613 13.213 11.2912 13.213 11.4265C13.213 11.5619 13.1614 11.6918 13.0696 11.7875C12.9778 11.8832 12.8533 11.937 12.7234 11.937H4.55261C4.34278 11.9478 4.13343 11.9073 3.94131 11.8187C3.74919 11.73 3.57963 11.5957 3.44619 11.4265C3.25988 11.1788 3.16192 10.8713 3.16906 10.5565C3.17621 10.2418 3.28801 9.93943 3.48536 9.70116L3.549 9.63479L4.34699 8.95076L2.10479 1.56424L0.34725 1.00272C0.222604 0.962782 0.118278 0.872849 0.0572231 0.752705C-0.00383129 0.632562 -0.016613 0.492049 0.02169 0.362079C0.059993 0.232109 0.146243 0.123328 0.261466 0.0596661C0.318519 0.028144 0.380967 0.00864779 0.445246 0.00229065C0.509524 -0.00406649 0.574375 0.00284001 0.636093 0.0226157L2.64331 0.66581C2.71884 0.689844 2.78767 0.732572 2.84393 0.790349C2.9002 0.848126 2.94222 0.919238 2.96642 0.997616L3.18672 1.72759H14.4957C14.5704 1.72778 14.6442 1.74582 14.7112 1.78033ZM5.2869 15C5.96284 15 6.51081 14.4286 6.51081 13.7238C6.51081 13.019 5.96284 12.4476 5.2869 12.4476C4.61095 12.4476 4.06299 13.019 4.06299 13.7238C4.06299 14.4286 4.61095 15 5.2869 15ZM11.6513 15C12.3273 15 12.8752 14.4286 12.8752 13.7238C12.8752 13.019 12.3273 12.4476 11.6513 12.4476C10.9754 12.4476 10.4274 13.019 10.4274 13.7238C10.4274 14.4286 10.9754 15 11.6513 15Z" fill="white"/>
-                                    </svg>
-                                    
-                                    Buy now
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-------- Section 10 (Posts Fifth Section With Cards) -------->
-
-        <section class="section10">
-            <div class="container">
-                <div class="section10-wrap">
-                    <div class="section10-wrap-top">
-                        <h2 class="section10-wrap-top-title">
-                            Latest Posts
-                        </h2>
-                        <p class="section10-wrap-top-p">
-                            Integer Cursus Bibendum Augue Ac Cursus
-                        </p>
-                    </div>
-                    <div class="section10-wrap-bottom">
-                        <div class="section10-wrap-bottom-cards">
-                            <div class="section10-wrap-bottom-cards-item">
-                                <img class="section10-wrap-bottom-cards-item-img" src="img/blog-image-1.png" alt="blog-01">
-                                <p class="section10-wrap-bottom-cards-item-p">
-                                    Whats Isthe Difference Between Good And Bat Typography
-                                </p>
-                                <div class="section10-wrap-bottom-cards-item-text">
-                                    <p class="section10-wrap-bottom-cards-item-text-p2">
-                                        7/27/20
-                                    </p>
-                                    <a class="section10-wrap-bottom-cards-item-text-link" href="">
-                                        Read More
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="section10-wrap-bottom-cards-item">
-                                <img class="section10-wrap-bottom-cards-item-img" src="img/blog-image-2.png" alt="blog-02">
-                                <p class="section10-wrap-bottom-cards-item-p">
-                                    Whats Isthe Difference Between Good And Bat Typography
-                                </p>
-                                <div class="section10-wrap-bottom-cards-item-text">
-                                    <p class="section10-wrap-bottom-cards-item-text-p2">
-                                        7/16/20
-                                    </p>
-                                    <a class="section10-wrap-bottom-cards-item-text-link" href="">
-                                        Read More
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="section10-wrap-bottom-cards-item">
-                                <img class="section10-wrap-bottom-cards-item-img" src="img/blog-image-3.png" alt="blog-03">
-                                <p class="section10-wrap-bottom-cards-item-p">
-                                    Whats Isthe Difference Between Good And Bat Typography
-                                </p>
-                                <div class="section10-wrap-bottom-cards-item-text">
-                                    <p class="section10-wrap-bottom-cards-item-text-p2">
-                                        7/06/20
-                                    </p>
-                                    <a class="section10-wrap-bottom-cards-item-text-link" href="">
-                                        Read More
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-------- Section 11 (Background With Email Entering) -------->
-
-        <section class="section11">
-            <div class="section11-wrap">
-                <div class="section11-wrap-top">
-                    <form class="section11-wrap-top-form" action="">
-                        <input class="section11-wrap-top-form-input" name="Email Adress" placeholder="Email Adress" type="text">
-                        <button class="section11-wrap-top-button">
-                            <svg class="section11-wrap-top-button-svg" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M11.8614 0.14561C11.7939 0.0784497 11.7085 0.0319508 11.6154 0.0115799C11.5223 -0.00879102 11.4253 -0.00218693 11.3358 0.0306157L0.323051 4.03041C0.228075 4.06639 0.146306 4.13038 0.0886045 4.21388C0.0309031 4.29738 0 4.39643 0 4.49789C0 4.59934 0.0309031 4.6984 0.0886045 4.78189C0.146306 4.86539 0.228075 4.92938 0.323051 4.96536L5.49906 6.5004L7.03584 11.685C7.07293 11.778 7.13714 11.8578 7.22015 11.914C7.30315 11.9701 7.40112 12.0001 7.50138 12C7.60254 11.9979 7.7007 11.9653 7.78291 11.9064C7.86512 11.8475 7.92753 11.7651 7.96191 11.67L11.9666 0.670583C12.0007 0.582126 12.0089 0.485807 11.9903 0.392859C11.9717 0.29991 11.927 0.214161 11.8614 0.14561Z" fill="white"/>
+                <div class="values-grid">
+                    <div class="value-card reveal">
+                        <div class="value-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="20" cy="12" r="6" stroke="#CE994E" stroke-width="1.5"/>
+                                <path d="M8 34c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="#CE994E" stroke-width="1.5" stroke-linecap="round"/>
                             </svg>
-                            <a class="section11-wrap-top-button-a"  href="">
-                                SUBSCRIBE
-                            </a>
-                        </button>
-                    </form>
-                </div>
-                <div class="section11-wrap-bottom">
-                    <svg class="section11-wrap-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <a href="">
-                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                            <path d="M18.7455 24.2982V18.561H20.681L20.9687 16.3147H18.7455V14.8839C18.7455 14.2357 18.9261 13.7919 19.8564 13.7919H21.0352V11.7892C20.4616 11.7277 19.8851 11.6981 19.3083 11.7003C17.5975 11.7003 16.4229 12.7447 16.4229 14.662V16.3105H14.5V18.5568H16.4271V24.2982H18.7455Z" fill="white"/>
-                        </a>
-                    </svg>
-                    <svg class="section11-wrap-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <a href="">
-                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                            <path d="M25 13.7303C24.4852 13.949 23.9249 14.1064 23.3478 14.1677C23.9469 13.8172 24.3956 13.2634 24.6097 12.6103C24.0474 12.9397 23.4315 13.1706 22.7892 13.2929C22.5208 13.0103 22.1961 12.7852 21.8354 12.6315C21.4747 12.4779 21.0858 12.3991 20.6928 12.3999C19.1029 12.3999 17.8242 13.669 17.8242 15.2264C17.8242 15.4451 17.8511 15.6638 17.8948 15.8742C15.5141 15.7516 13.3908 14.6316 11.9792 12.9168C11.722 13.3494 11.5872 13.842 11.5889 14.3433C11.5889 15.3242 12.0953 16.189 12.8676 16.6977C12.4125 16.68 11.968 16.5568 11.5704 16.3381V16.3729C11.5704 17.7464 12.5563 18.8846 13.8703 19.1464C13.6236 19.2095 13.3698 19.2418 13.1149 19.2425C12.9281 19.2425 12.7515 19.2243 12.5731 19.1994C12.9365 20.3194 13.9948 21.1329 15.255 21.1594C14.2691 21.9199 13.0341 22.3672 11.6932 22.3672C11.4526 22.3672 11.2305 22.359 11 22.3324C12.272 23.136 13.7812 23.5999 15.4064 23.5999C20.6827 23.5999 23.5699 19.2955 23.5699 15.5594C23.5699 15.4368 23.5699 15.3142 23.5615 15.1916C24.1201 14.789 24.6097 14.2903 25 13.7303Z" fill="white"/>
-                        </a>
-                    </svg>
-                    <svg class="section11-wrap-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <a href="">
-                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                            <path d="M23.3018 19.6979V18.0004H25V16.7278H23.3018V15.0303H22.0292V16.7278H20.3317V18.0004H22.0292V19.6979H23.3018ZM15.2434 14.984C16.0378 14.984 16.5728 15.3234 16.8771 15.6123L18.0845 14.4413C17.3497 13.7542 16.3912 13.3335 15.2434 13.3335C12.9029 13.3328 11 15.2343 11 17.5769C11 19.9195 12.9029 21.821 15.2434 21.821C17.6925 21.821 19.3185 20.0983 19.3185 17.6751C19.3185 17.3224 19.2737 17.0721 19.2112 16.8056H15.2413V18.3874H17.5776C17.4668 19.0542 16.8687 20.1796 15.2434 20.1796C13.839 20.1796 12.6933 19.0122 12.6933 17.5825C12.6933 16.1507 13.839 14.984 15.2434 14.984Z" fill="white"/>
-                        </a>
-                    </svg>
-                    <svg class="section11-wrap-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <a href="">
-                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                            <path d="M13.2316 14.7634C14.0774 14.7634 14.7632 14.0777 14.7632 13.2318C14.7632 12.3859 14.0774 11.7002 13.2316 11.7002C12.3857 11.7002 11.7 12.3859 11.7 13.2318C11.7 14.0777 12.3857 14.7634 13.2316 14.7634Z" fill="white"/>
-                            <path d="M16.2093 15.9244V24.4217H18.8476V20.2196C18.8476 19.1108 19.0562 18.037 20.431 18.037C21.7869 18.037 21.8037 19.3047 21.8037 20.2896V24.4224H24.4434V19.7625C24.4434 17.4735 23.9506 15.7144 21.2752 15.7144C19.9907 15.7144 19.1297 16.4193 18.7776 17.0864H18.7419V15.9244H16.2093ZM11.9099 15.9244H14.5524V24.4217H11.9099V15.9244Z" fill="white"/>
-                        </a>
-                    </svg>
+                        </div>
+                        <h3 class="value-card-title">Прямі відносини</h3>
+                        <p class="value-card-desc">Ми працюємо безпосередньо з фермерами, забезпечуючи справедливу оплату та довгострокову співпрацю</p>
+                    </div>
+
+                    <div class="value-card reveal reveal--up">
+                        <div class="value-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 6C12 6 6 12 6 20s6 14 14 14 14-6 14-14S28 6 20 6z" stroke="#CE994E" stroke-width="1.5"/>
+                                <path d="M20 6c0 8-4 14-4 14s4 6 4 14" stroke="#CE994E" stroke-width="1.5"/>
+                                <path d="M6 20h28" stroke="#CE994E" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                        <h3 class="value-card-title">Сталий розвиток</h3>
+                        <p class="value-card-desc">Екологічне пакування, компенсація вуглецевого сліду та підтримка органічного землеробства</p>
+                    </div>
+
+                    <div class="value-card reveal reveal--up" style="--delay: 0.1s">
+                        <div class="value-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 28V16l10-8 10 8v12" stroke="#CE994E" stroke-width="1.5" stroke-linejoin="round"/>
+                                <rect x="16" y="20" width="8" height="8" stroke="#CE994E" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                        <h3 class="value-card-title">Мале обсмажування</h3>
+                        <p class="value-card-desc">Партії до 15 кг. Кожне обсмажування — унікальне, ручне, під наглядом нашого роастера</p>
+                    </div>
+
+                    <div class="value-card reveal reveal--right">
+                        <div class="value-card-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 8l3.09 6.26L30 15.27l-5 4.87 1.18 6.88L20 23.77l-6.18 3.25L15 20.14l-5-4.87 6.91-1.01L20 8z" stroke="#CE994E" stroke-width="1.5" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="value-card-title">Якість SCA</h3>
+                        <p class="value-card-desc">Усі наші зернини проходять Q-Grader оцінку. Тільки кава з балом від 80+ потрапляє до вас</p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!------------------- Section 12 (Contact) ------------------->
-
-        <section class="section12">
+        <!-- ===================== QUOTE ===================== -->
+        <section class="section-quote">
             <div class="container">
-                <div class="section12-wrap">
-                    <div class="section12-wrap-top">
-                        <h2 class="section12-wrap-top-h2">
-                            Contact
-                        </h2>
-                        <p class="section12-wrap-top-p">
-                            Sed Ut Perspiciatis Unde Omnis Iste Natus Error Sit Voluptatem Accusantium Doloremque
-                        </p>
+                <div class="quote-wrap reveal">
+                    <div class="quote-logo">
+                        <img src="img/logo.png" alt="Aureline" class="quote-logo-img">
                     </div>
-                
-                    <!---------------- 1st container ---------------->
-                    <div class="section12-wrap-bottom">
-                        <div class="section12-wrap-bottom-left">
-                            <div class="section12-wrap-bottom-left-top">
-                                <div class="section12-wrap-bottom-left-top-line">
-                                    <div class="section12-wrap-bottom-left-top-line-icon">
-                                        <svg class="section12-wrap-bottom-left-top-first-svg" width="24" height="34" viewBox="0 0 24 34" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M3.53413 3.49817C5.78157 1.26027 8.82328 0.00264904 11.9949 1.0079e-09C15.1683 -4.10907e-05 18.2126 1.25639 20.4623 3.49458C22.7119 5.73278 23.9838 8.77064 24 11.944C24 16.6896 21.3429 20.6544 19.3991 23.5548L19.3874 23.5723L19.031 24.112C17.0855 26.9309 14.9989 29.6497 12.779 32.2579L12.0051 33.1642L11.2312 32.2579C9.01102 29.6499 6.92434 26.9311 4.97921 24.112L4.62282 23.5825C2.6678 20.6805 0 16.6992 0 11.944C0.0161395 8.77241 1.28668 5.73607 3.53413 3.49817ZM8.28388 16.1844C9.38234 16.9184 10.6738 17.3101 11.9949 17.3101C13.7665 17.3101 15.4655 16.6064 16.7181 15.3537C17.9708 14.101 18.6746 12.402 18.6746 10.6305C18.6746 9.30934 18.2828 8.0179 17.5489 6.91943C16.8149 5.82096 15.7717 4.96481 14.5511 4.45924C13.3306 3.95367 11.9875 3.8214 10.6918 4.07913C9.39604 4.33687 8.20583 4.97305 7.27166 5.90722C6.33749 6.84138 5.70131 8.03159 5.44358 9.32732C5.18584 10.623 5.31812 11.9661 5.82369 13.1867C6.32926 14.4072 7.18541 15.4504 8.28388 16.1844ZM15.793 10.6304C15.793 12.728 14.0926 14.4285 11.995 14.4285C9.89735 14.4285 8.19691 12.728 8.19691 10.6304C8.19691 8.53281 9.89735 6.83237 11.995 6.83237C14.0926 6.83237 15.793 8.53281 15.793 10.6304Z" fill="#71C55D"/>
-                                        </svg>
-                                    </div>
-                                    <p class="section12-wrap-bottom-left-top-p">
-                                        A108 Adam Street New York, NY 535022
-                                    </p>
-                                </div>
+                    <blockquote class="quote-text">
+                        "У кожній чашці Aureline — ранок, що не поспішає. Пауза між вчора і сьогодні."
+                    </blockquote>
+                    <cite class="quote-author">— Засновниця Aureline</cite>
+                </div>
+            </div>
+        </section>
 
-                                <div class="section12-wrap-bottom-left-top-line">
-                                    <div class="section12-wrap-bottom-left-top-line-icon">
-                                        <svg class="section12-wrap-bottom-left-top-second-svg" width="32" height="24" viewBox="0 0 32 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M31.3937 7.925C31.6375 7.73125 32 7.9125 32 8.21875V21C32 22.6562 30.6562 24 29 24H3C1.34375 24 0 22.6562 0 21V8.225C0 7.9125 0.35625 7.7375 0.60625 7.93125C2.00625 9.01875 3.8625 10.4 10.2375 15.0312C11.5563 15.9937 13.7812 18.0188 16 18.0063C18.2313 18.025 20.5 15.9563 21.7687 15.0312C28.1437 10.4 29.9937 9.0125 31.3937 7.925ZM16 16C17.45 16.025 19.5375 14.175 20.5875 13.4125C28.8812 7.39375 29.5125 6.86875 31.425 5.36875C31.7875 5.0875 32 4.65 32 4.1875V3C32 1.34375 30.6562 0 29 0H3C1.34375 0 0 1.34375 0 3V4.1875C0 4.65 0.2125 5.08125 0.575 5.36875C2.4875 6.8625 3.11875 7.39375 11.4125 13.4125C12.4625 14.175 14.55 16.025 16 16Z" fill="#71C55D"/>
-                                        </svg>
-                                    </div>
-                                    <p class="section12-wrap-bottom-left-top-p">
-                                        info@mail.com
-                                    </p>
-                                </div>
+        <!-- ===================== CONTACT ===================== -->
+        <section class="section-contact" id="contact">
+            <div class="container">
+                <div class="contact-wrap">
+                    <div class="contact-text reveal">
+                        <p class="section-eyebrow">Зв'яжіться з нами</p>
+                        <h2 class="section-h2">Готові відчути<br><em>різницю?</em></h2>
+                        <p class="contact-desc">
+                            Залиште заявку — і ми підберемо каву, яка підійде саме вам. Або просто напишіть, якщо маєте питання
+                        </p>
+                        <div class="contact-info">
+                            <a href="mailto:hello@aureline.com" class="contact-info-link">hello@aureline.com</a>
+                            <a href="tel:+380000000000" class="contact-info-link">+38 (000) 000-00-00</a>
+                        </div>
+                    </div>
 
-                                <div class="section12-wrap-bottom-left-top-line">
-                                    <div class="section12-wrap-bottom-left-top-line-icon">
-                                        <svg class="section12-wrap-bottom-left-top-third-svg" width="28" height="27" viewBox="0 0 28 27" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M11.6388 15.7671C13.3551 17.4815 15.4318 18.8052 17.723 19.6451L20.8227 17.2163C20.9146 17.154 21.0235 17.1206 21.1351 17.1206C21.2467 17.1206 21.3557 17.154 21.4476 17.2163L27.2029 20.8676C27.4214 20.9969 27.6064 21.1745 27.7432 21.3864C27.88 21.5982 27.9649 21.8384 27.9912 22.0881C28.0175 22.3378 27.9845 22.5901 27.8948 22.8251C27.8051 23.0601 27.6611 23.2713 27.4742 23.4421L24.7774 26.0652C24.3912 26.4409 23.9166 26.7167 23.3958 26.8679C22.875 27.019 22.3243 27.0409 21.7929 26.9315C16.4915 25.8533 11.6052 23.3283 7.69226 19.6451C3.86617 15.9252 1.21854 11.1919 0.0705324 6.01952C-0.0428758 5.50432 -0.019206 4.96902 0.139248 4.46547C0.297702 3.96193 0.585567 3.50723 0.974945 3.14544L3.7704 0.48996C3.94339 0.314914 4.15435 0.180673 4.3875 0.0972864C4.62064 0.0139001 4.86992 -0.01647 5.11667 0.00845012C5.36342 0.0333703 5.60125 0.112935 5.81235 0.241186C6.02345 0.369438 6.20234 0.543053 6.33564 0.749031L10.1671 6.34336C10.2331 6.43121 10.2688 6.53764 10.2688 6.64696C10.2688 6.75628 10.2331 6.86271 10.1671 6.95056L7.64293 9.93798C8.51904 12.1489 9.88401 14.1401 11.6388 15.7671Z" fill="#71C55D"/>
-                                        </svg>
-                                    </div>
-                                    <p class="section12-wrap-bottom-left-top-p">
-                                        +1 5589 55488
-                                    </p>
+                    <div class="contact-form-wrap reveal reveal--right">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="form-label">Ім'я</label>
+                                    <input type="text" class="form-input" placeholder="Ваше ім'я">
                                 </div>
-                                <div class="section12-wrap-bottom-left-bottom">
-                                    <!-- FIRST -->
-                                    <svg class="section12-wrap-bottom-left-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <a href="">
-                                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                                            <path d="M18.7455 24.2982V18.561H20.681L20.9687 16.3147H18.7455V14.8839C18.7455 14.2357 18.9261 13.7919 19.8564 13.7919H21.0352V11.7892C20.4616 11.7277 19.8851 11.6981 19.3083 11.7003C17.5975 11.7003 16.4229 12.7447 16.4229 14.662V16.3105H14.5V18.5568H16.4271V24.2982H18.7455Z" fill="white"/>
-                                        </a>
-                                    </svg>
-                                    <!-- SECOND -->
-                                    <svg class="section12-wrap-bottom-left-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <a href="">
-                                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                                            <path d="M25 13.7308C24.4852 13.9495 23.9249 14.1069 23.3478 14.1682C23.9469 13.8177 24.3956 13.2639 24.6097 12.6108C24.0474 12.9402 23.4315 13.1711 22.7892 13.2934C22.5208 13.0108 22.1961 12.7857 21.8354 12.632C21.4747 12.4784 21.0858 12.3995 20.6928 12.4004C19.1029 12.4004 17.8242 13.6695 17.8242 15.2269C17.8242 15.4456 17.8511 15.6643 17.8948 15.8747C15.5141 15.7521 13.3908 14.6321 11.9792 12.9173C11.722 13.3499 11.5872 13.8425 11.5889 14.3438C11.5889 15.3247 12.0953 16.1895 12.8676 16.6981C12.4125 16.6805 11.968 16.5573 11.5704 16.3386V16.3734C11.5704 17.7469 12.5563 18.8851 13.8703 19.1469C13.6236 19.21 13.3698 19.2423 13.1149 19.243C12.9281 19.243 12.7515 19.2248 12.5731 19.1999C12.9365 20.3199 13.9948 21.1334 15.255 21.1599C14.2691 21.9204 13.0341 22.3677 11.6932 22.3677C11.4526 22.3677 11.2305 22.3594 11 22.3329C12.272 23.1365 13.7812 23.6004 15.4064 23.6004C20.6827 23.6004 23.5699 19.296 23.5699 15.5599C23.5699 15.4373 23.5699 15.3147 23.5615 15.1921C24.1201 14.7895 24.6097 14.2908 25 13.7308Z" fill="white"/>
-                                        </a>
-                                    </svg>
-                                    <!-- THIRD -->
-                                    <svg class="section12-wrap-bottom-left-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <a href="">
-                                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                                            <path d="M13.2316 14.7634C14.0774 14.7634 14.7632 14.0777 14.7632 13.2318C14.7632 12.3859 14.0774 11.7002 13.2316 11.7002C12.3857 11.7002 11.7 12.3859 11.7 13.2318C11.7 14.0777 12.3857 14.7634 13.2316 14.7634Z" fill="white"/>
-                                            <path d="M16.2093 15.9244V24.4217H18.8476V20.2196C18.8476 19.1108 19.0562 18.037 20.431 18.037C21.7869 18.037 21.8037 19.3047 21.8037 20.2896V24.4224H24.4434V19.7625C24.4434 17.4735 23.9506 15.7144 21.2752 15.7144C19.9907 15.7144 19.1297 16.4193 18.7776 17.0864H18.7419V15.9244H16.2093ZM11.9099 15.9244H14.5524V24.4217H11.9099V15.9244Z" fill="white"/>
-                                        </a>
-                                    </svg>
-                                    <!-- FOURTH -->
-                                    <svg class="section12-wrap-bottom-left-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <a href="">
-                                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                                            <path d="M23.3018 19.6974V17.9999H25V16.7273H23.3018V15.0298H22.0292V16.7273H20.3317V17.9999H22.0292V19.6974H23.3018ZM15.2434 14.9835C16.0378 14.9835 16.5728 15.3229 16.8771 15.6118L18.0845 14.4408C17.3497 13.7537 16.3912 13.333 15.2434 13.333C12.9029 13.3323 11 15.2338 11 17.5764C11 19.919 12.9029 21.8205 15.2434 21.8205C17.6925 21.8205 19.3185 20.0978 19.3185 17.6746C19.3185 17.3219 19.2737 17.0716 19.2112 16.8051H15.2413V18.3869H17.5776C17.4668 19.0537 16.8687 20.1791 15.2434 20.1791C13.839 20.1791 12.6933 19.0117 12.6933 17.582C12.6933 16.1503 13.839 14.9835 15.2434 14.9835Z" fill="white"/>
-                                        </a>
-                                    </svg>
-                                    <!-- FIFTH -->
-                                    <svg class="section12-wrap-bottom-left-bottom-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <a href="">
-                                            <circle cx="18" cy="18" r="18" fill="#71C55D"/>
-                                            <path fill-rule="evenodd" clip-rule="evenodd" d="M19.8857 14.201C19.3938 14.1785 19.246 14.1738 18 14.1738C16.754 14.1738 16.6062 14.1785 16.1143 14.201C15.8184 14.2045 15.5253 14.2588 15.2478 14.3616C15.0465 14.4393 14.8637 14.5582 14.7111 14.7108C14.5585 14.8634 14.4396 15.0462 14.3619 15.2475C14.2592 15.525 14.2048 15.8181 14.2013 16.114C14.1788 16.6059 14.1741 16.7537 14.1741 17.9997C14.1741 19.2457 14.1788 19.3935 14.2013 19.8854C14.2048 20.1813 14.2592 20.4744 14.3619 20.7518C14.4396 20.9532 14.5585 21.136 14.7111 21.2886C14.8637 21.4411 15.0465 21.5601 15.2478 21.6377C15.5253 21.7405 15.8184 21.7948 16.1143 21.7983C16.6062 21.8209 16.754 21.8256 18 21.8256C19.246 21.8256 19.3938 21.8209 19.8857 21.7983C20.1816 21.7948 20.4747 21.7405 20.7521 21.6377C20.9535 21.5601 21.1363 21.4411 21.2889 21.2886C21.4414 21.136 21.5604 20.9532 21.638 20.7518C21.7408 20.4744 21.7951 20.1813 21.7986 19.8854C21.8212 19.3935 21.8259 19.2465 21.8259 18.0001C21.8259 16.7537 21.8212 16.6059 21.7986 16.114C21.7951 15.8181 21.7408 15.525 21.638 15.2475C21.5604 15.0462 21.4414 14.8634 21.2889 14.7108C21.1363 14.5582 20.9535 14.4393 20.7521 14.3616C20.4747 14.2588 20.1816 14.2045 19.8857 14.201ZM16.0758 13.361C16.5735 13.3385 16.7326 13.333 18 13.333C19.2678 13.333 19.426 13.3381 19.9238 13.3614C20.311 13.369 20.694 13.4423 21.0566 13.578C21.3667 13.6979 21.6483 13.8813 21.8833 14.1163C22.1184 14.3514 22.3018 14.633 22.4216 14.943C22.5575 15.3055 22.6308 15.6884 22.6386 16.0755C22.6612 16.5732 22.6666 16.7319 22.6666 17.9997C22.6666 19.2675 22.6612 19.4257 22.6386 19.9235C22.631 20.3106 22.5578 20.6937 22.422 21.0563C22.3021 21.3664 22.1188 21.648 21.8837 21.883C21.6487 22.1181 21.3671 22.3014 21.057 22.4213C20.6944 22.5572 20.3114 22.6306 19.9242 22.6383C19.4264 22.6609 19.2674 22.6663 18 22.6663C16.7326 22.6663 16.5739 22.6609 16.0761 22.6383C15.689 22.6306 15.3059 22.5572 14.9433 22.4213C14.6333 22.3014 14.3517 22.1181 14.1166 21.883C13.8816 21.648 13.6982 21.3664 13.5783 21.0563C13.4425 20.6938 13.3691 20.3109 13.3613 19.9239C13.3388 19.4261 13.3333 19.2675 13.3333 17.9997C13.3333 16.7319 13.3388 16.5736 13.3613 16.0758C13.3691 15.6887 13.4425 15.3056 13.5783 14.943C13.6982 14.633 13.8816 14.3514 14.1166 14.1163C14.3517 13.8813 14.6333 13.6979 14.9433 13.578C15.3058 13.4422 15.6887 13.3688 16.0758 13.361ZM20.4913 16.0684C20.8006 16.0684 21.0513 15.8177 21.0513 15.5084C21.0513 15.1991 20.8006 14.9484 20.4913 14.9484C20.182 14.9484 19.9313 15.1991 19.9313 15.5084C19.9313 15.8177 20.182 16.0684 20.4913 16.0684ZM18 15.6034C17.5261 15.6034 17.0628 15.7439 16.6687 16.0072C16.2746 16.2706 15.9675 16.6448 15.7861 17.0827C15.6047 17.5206 15.5573 18.0024 15.6497 18.4672C15.7422 18.9321 15.9704 19.3591 16.3056 19.6942C16.6407 20.0293 17.0677 20.2576 17.5325 20.35C17.9974 20.4425 18.4792 20.395 18.9171 20.2137C19.3549 20.0323 19.7292 19.7251 19.9925 19.3311C20.2558 18.937 20.3964 18.4737 20.3964 17.9997C20.3964 17.3642 20.1439 16.7547 19.6945 16.3053C19.2451 15.8559 18.6356 15.6034 18 15.6034ZM18 19.5553C17.6924 19.5553 17.3916 19.4641 17.1358 19.2931C16.88 19.1222 16.6806 18.8793 16.5629 18.595C16.4452 18.3108 16.4143 17.998 16.4744 17.6963C16.5344 17.3945 16.6825 17.1173 16.9001 16.8998C17.1176 16.6822 17.3948 16.5341 17.6966 16.4741C17.9983 16.414 18.3111 16.4448 18.5953 16.5626C18.8796 16.6803 19.1225 16.8797 19.2934 17.1355C19.4644 17.3913 19.5556 17.6921 19.5556 17.9997C19.5556 18.4123 19.3917 18.8079 19.1 19.0997C18.8083 19.3914 18.4126 19.5553 18 19.5553Z" fill="white"/>
-                                        </a>
-                                    </svg>
+                                <div class="form-group">
+                                    <label class="form-label">Телефон</label>
+                                    <input type="tel" class="form-input" placeholder="+38 (___) ___-__-__">
                                 </div>
                             </div>
-                        </div>
-                        <div class="section12-wrap-bottom-right">
-                            <form action="" class="section12-wrap-bottom-right-form">
-                                <div class="section12-wrap-bottom-right-form-first">
-                                    <input type="text" placeholder="Your Name" class="section12-wrap-bottom-right-form-first-input">
-                                </div>
-
-                                <div class="section12-wrap-bottom-right-form-second">
-                                    <input type="text" placeholder="Email Adress" class="section12-wrap-bottom-right-form-second-input">
-                                </div>
-
-                                <div class="section12-wrap-bottom-right-form-third">
-                                    <input type="text" placeholder="Subject" class="section12-wrap-bottom-right-form-third-input">
-                                </div>
-
-                                <div class="section12-wrap-bottom-right-form-fourth">
-                                    <textarea name="" id="" placeholder="Message" class="section12-wrap-bottom-right-form-fourth-textarea"></textarea>
-                                </div>
-
-                                <div class="section12-wrap-bottom-right-form-fifth">
-                                    <button class="section12-wrap-bottom-right-form-fifth-button">
-                                        <a class="section12-wrap-bottom-right-form-fifth-button-a" href="">
-                                            Send Message
-                                        </a>
-                                    </button>
-                                </div>
-                            </form>
-                        </div>
+                            <div class="form-group">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-input" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Повідомлення</label>
+                                <textarea class="form-input form-textarea" placeholder="Розкажіть, яку каву ви шукаєте…"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full">Надіслати</button>
+                        </form>
                     </div>
                 </div>
             </div>
@@ -956,107 +326,52 @@
 
     </main>
 
-        <!-------------------------- FOOTER -------------------------->
-
-    <footer>
-        <div class="footer">
-            <div class="container">
-                <div class="footer-wrap">
-                    <div class="footer-wrap-left">
-                        <div class="footer-wrap-left-top">
-                            <svg class="footer-wrap-left-top-svg" width="290" height="40" viewBox="0 0 290 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M84.18 32.36C82.548 32.36 81.168 31.976 80.04 31.208C78.912 30.416 78.06 29.36 77.484 28.04C76.908 26.696 76.62 25.196 76.62 23.54C76.62 21.908 76.908 20.42 77.484 19.076C78.06 17.732 78.888 16.676 79.968 15.908C81.072 15.116 82.356 14.72 83.82 14.72C86.244 14.72 88.044 15.404 89.22 16.772C90.42 18.116 91.02 20.072 91.02 22.64L90.948 24.08H80.04C80.04 26.096 80.472 27.74 81.336 29.012C82.2 30.284 83.388 30.92 84.9 30.92C86.028 30.92 86.976 30.68 87.744 30.2C88.536 29.72 89.268 29 89.94 28.04L90.66 28.58C89.868 29.9 88.944 30.86 87.888 31.46C86.832 32.06 85.596 32.36 84.18 32.36ZM87.6 22.64C87.6 20.528 87.288 18.92 86.664 17.816C86.04 16.712 85.092 16.16 83.82 16.16C83.1 16.16 82.452 16.448 81.876 17.024C81.3 17.576 80.844 18.344 80.508 19.328C80.196 20.312 80.04 21.416 80.04 22.64H87.6ZM95.9663 19.22C95.3903 17.876 94.8383 16.94 94.3103 16.412C93.7823 15.86 93.0863 15.56 92.2223 15.512V14.792C92.3423 14.792 92.5103 14.78 92.7263 14.756C92.9663 14.732 93.2063 14.72 93.4463 14.72C94.7183 14.72 95.8703 15.044 96.9023 15.692C97.9343 16.316 98.8223 17.492 99.5663 19.22L102.806 26.96L107.846 15.08H109.646L102.266 32.36H101.546L95.9663 19.22ZM119.556 32.36C117.924 32.36 116.508 31.976 115.308 31.208C114.108 30.416 113.196 29.348 112.572 28.004C111.948 26.66 111.636 25.172 111.636 23.54C111.636 21.908 111.948 20.42 112.572 19.076C113.196 17.732 114.108 16.676 115.308 15.908C116.508 15.116 117.924 14.72 119.556 14.72C121.188 14.72 122.604 15.116 123.804 15.908C125.004 16.676 125.916 17.732 126.54 19.076C127.164 20.42 127.476 21.908 127.476 23.54C127.476 25.172 127.164 26.66 126.54 28.004C125.916 29.348 125.004 30.416 123.804 31.208C122.604 31.976 121.188 32.36 119.556 32.36ZM119.556 30.92C120.444 30.92 121.224 30.596 121.896 29.948C122.592 29.3 123.12 28.412 123.48 27.284C123.864 26.156 124.056 24.908 124.056 23.54C124.056 22.172 123.864 20.924 123.48 19.796C123.12 18.668 122.592 17.78 121.896 17.132C121.224 16.484 120.444 16.16 119.556 16.16C118.668 16.16 117.876 16.484 117.18 17.132C116.508 17.78 115.98 18.668 115.596 19.796C115.236 20.924 115.056 22.172 115.056 23.54C115.056 24.908 115.236 26.156 115.596 27.284C115.98 28.412 116.508 29.3 117.18 29.948C117.876 30.596 118.668 30.92 119.556 30.92ZM131.841 12.56C131.841 11.336 131.673 10.436 131.337 9.86C131.001 9.26 130.329 8.96 129.321 8.96H128.601V8.24H131.841C132.729 8.24 133.389 8.36 133.821 8.6C134.277 8.816 134.601 9.224 134.793 9.824C134.985 10.424 135.081 11.336 135.081 12.56V32H131.841V12.56ZM146.572 32.36C144.772 32.36 143.296 31.88 142.144 30.92C141.016 29.96 140.452 28.28 140.452 25.88V19.4C140.452 18.176 140.284 17.276 139.948 16.7C139.612 16.1 138.94 15.8 137.932 15.8H137.572V15.08H140.452C141.34 15.08 142 15.2 142.432 15.44C142.888 15.656 143.212 16.064 143.404 16.664C143.596 17.264 143.692 18.176 143.692 19.4V25.88C143.692 27.56 144.064 28.796 144.808 29.588C145.576 30.356 146.524 30.74 147.652 30.74C148.924 30.74 150.124 30.104 151.252 28.832V15.08H154.492V32H152.692L151.432 30.56H151.252C150.748 31.064 150.088 31.496 149.272 31.856C148.48 32.192 147.58 32.36 146.572 32.36ZM164.686 32.36C163.342 32.36 162.286 31.976 161.518 31.208C160.75 30.44 160.366 29.264 160.366 27.68V16.52H157.846V15.08H160.366V11.84L162.166 9.68H163.606V15.08H167.926V16.52H163.606V27.68C163.606 29.84 164.446 30.92 166.126 30.92C166.702 30.92 167.182 30.86 167.566 30.74C167.974 30.62 168.394 30.44 168.826 30.2L169.186 30.92C168.634 31.328 168.022 31.676 167.35 31.964C166.678 32.228 165.79 32.36 164.686 32.36ZM173.754 12.92C173.202 12.92 172.722 12.692 172.314 12.236C171.93 11.78 171.738 11.24 171.738 10.616C171.738 10.112 171.882 9.716 172.17 9.428C172.482 9.14 172.89 8.996 173.394 8.996C173.946 8.996 174.414 9.224 174.798 9.68C175.206 10.136 175.41 10.676 175.41 11.3C175.41 11.804 175.254 12.2 174.942 12.488C174.654 12.776 174.258 12.92 173.754 12.92ZM172.386 19.4C172.386 18.176 172.218 17.276 171.882 16.7C171.546 16.1 170.874 15.8 169.866 15.8H169.146V15.08H172.386C173.274 15.08 173.934 15.2 174.366 15.44C174.822 15.656 175.146 16.064 175.338 16.664C175.53 17.264 175.626 18.176 175.626 19.4V32H172.386V19.4ZM187.653 32.36C186.021 32.36 184.605 31.976 183.405 31.208C182.205 30.416 181.293 29.348 180.669 28.004C180.045 26.66 179.733 25.172 179.733 23.54C179.733 21.908 180.045 20.42 180.669 19.076C181.293 17.732 182.205 16.676 183.405 15.908C184.605 15.116 186.021 14.72 187.653 14.72C189.285 14.72 190.701 15.116 191.901 15.908C193.101 16.676 194.013 17.732 194.637 19.076C195.261 20.42 195.573 21.908 195.573 23.54C195.573 25.172 195.261 26.66 194.637 28.004C194.013 29.348 193.101 30.416 191.901 31.208C190.701 31.976 189.285 32.36 187.653 32.36ZM187.653 30.92C188.541 30.92 189.321 30.596 189.993 29.948C190.689 29.3 191.217 28.412 191.577 27.284C191.961 26.156 192.153 24.908 192.153 23.54C192.153 22.172 191.961 20.924 191.577 19.796C191.217 18.668 190.689 17.78 189.993 17.132C189.321 16.484 188.541 16.16 187.653 16.16C186.765 16.16 185.973 16.484 185.277 17.132C184.605 17.78 184.077 18.668 183.693 19.796C183.333 20.924 183.153 22.172 183.153 23.54C183.153 24.908 183.333 26.156 183.693 27.284C184.077 28.412 184.605 29.3 185.277 29.948C185.973 30.596 186.765 30.92 187.653 30.92ZM200.335 19.4C200.335 18.176 200.167 17.276 199.831 16.7C199.495 16.1 198.823 15.8 197.815 15.8H197.095V15.08H200.335C201.223 15.08 201.895 15.2 202.351 15.44C202.831 15.68 203.179 16.04 203.395 16.52H203.575C204.079 16.016 204.727 15.596 205.519 15.26C206.335 14.9 207.247 14.72 208.255 14.72C210.055 14.72 211.519 15.2 212.647 16.16C213.799 17.12 214.375 18.8 214.375 21.2V32H211.135V21.2C211.135 19.52 210.751 18.296 209.983 17.528C209.239 16.736 208.303 16.34 207.175 16.34C205.903 16.34 204.703 16.976 203.575 18.248V32H200.335V19.4Z" fill="white"/>
-                                <path d="M37.9075 39.9486C32.5357 39.9486 27.1639 40.0878 21.799 39.9082C17.284 39.7691 13.8254 37.5577 11.5513 33.5552C10.5926 31.8698 9.95216 30.0982 9.94803 28.1122C9.94803 27.4818 10.1409 27.3273 10.7331 27.3301C16.2867 27.3482 21.8403 27.3399 27.3995 27.3426C28.584 27.3426 29.7782 27.4359 30.9504 27.415C32.3649 27.39 33.7823 27.3343 35.201 27.3399C37.6334 27.3482 40.0659 27.3232 42.5011 27.3399C46.7145 27.3802 50.1703 29.0294 52.6538 32.4961C54.0521 34.453 54.8648 36.7745 54.9953 39.1846C55.0353 39.8206 54.8245 39.9681 54.2295 39.9653C48.7916 39.9458 43.3482 39.9542 37.913 39.9542L37.9075 39.9486Z" fill="white"/>
-                                <path d="M28.252 13.586C33.5288 13.586 38.8069 13.5957 44.0837 13.5735C44.7076 13.5735 44.9418 13.7321 44.9101 14.3918C44.7104 18.3595 42.9528 21.4699 39.84 23.8233C37.6003 25.5156 35.0343 26.2657 32.2644 26.2156C21.7783 26.025 11.2965 26.1516 0.8201 26.1307C0.145183 26.1307 -0.0531599 25.9373 0.011577 25.2581C0.452339 20.6447 2.6107 17.2155 6.69739 15.0167C8.6574 13.9618 10.7524 13.6083 12.908 13.5888C18.025 13.5429 23.142 13.5735 28.2575 13.5735L28.252 13.586Z" fill="white"/>
-                                <path d="M15.5856 2.01656C17.4272 0.821099 19.3914 0.0167003 21.6117 0.0153086C32.4866 0.00510288 43.3615 0 54.2364 0C54.7873 0 55.0105 0.0890684 54.954 0.718114C54.7267 3.24265 53.9099 5.5292 52.3741 7.53741C50.2406 10.3333 47.4459 11.9268 43.9611 12.3054C43.3242 12.3723 42.6842 12.4048 42.0438 12.4028C35.5701 12.4028 29.0964 12.3429 22.6337 12.4306C18.7343 12.4835 14.8364 12.4543 10.9384 12.4877C9.96317 12.496 9.93563 12.4877 10.0128 11.4856C10.1464 9.58713 10.7121 7.74542 11.6656 6.10397C12.6269 4.442 13.9718 3.03965 15.5856 2.01656Z" fill="white"/>
-                            </svg>
-                        </div>
-                        <div class="footer-wrap-left-bottom">
-                            <p class="footer-wrap-left-bottom-p">
-                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the. 
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <div class="footer-wrap-right">
-                        <ul class="footer-wrap-right-ul">
-                            <h6 class="footer-wrap-right-ul-h6">
-                                ABOUT US
-                            </h6>
-                            <li class="footer-wrap-right-ul-li">
-                                About Us
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Features Item
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Live Streaming
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Privacy Policy
-                            </li>
-                        </ul>
-    
-                        <ul class="footer-wrap-right-ul">
-                            <h6 class="footer-wrap-right-ul-h6">
-                                ABOUT US
-                            </h6>
-                            <li class="footer-wrap-right-ul-li">
-                                About Us
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Features Item
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Live Streaming
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Privacy Policy
-                            </li>
-                        </ul>
-    
-                        <ul class="footer-wrap-right-ul">
-                            <h6 class="footer-wrap-right-ul-h6">
-                                Support
-                            </h6>
-                            <li class="footer-wrap-right-ul-li">
-                                Faq
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Editor Help
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Contact Us
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Privacy Policy
-                            </li>
-                        </ul>
-    
-                        <ul class="footer-wrap-right-ul">
-                            <h6 class="footer-wrap-right-ul-h6">
-                                ABOUT US
-                            </h6>
-                            <li class="footer-wrap-right-ul-li">
-                                About Us
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Features Item
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Live Streaming
-                            </li>
-                            <li class="footer-wrap-right-ul-li">
-                                Privacy Policy
-                            </li>
-                        </ul>
-                    </div>
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-wrap">
+                <div class="footer-brand">
+                    <img src="img/logo.png" alt="Aureline" class="footer-logo">
+                    <span class="footer-brand-name">AURELINE</span>
+                    <p class="footer-tagline">Кава, народжена на світанку</p>
                 </div>
+
+                <div class="footer-nav-group">
+                    <h6 class="footer-nav-title">Меню</h6>
+                    <ul class="footer-nav-ul">
+                        <li><a href="#hero">Головна</a></li>
+                        <li><a href="#about">Про нас</a></li>
+                        <li><a href="#product">Продукт</a></li>
+                        <li><a href="#values">Цінності</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-group">
+                    <h6 class="footer-nav-title">Підтримка</h6>
+                    <ul class="footer-nav-ul">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Доставка</a></li>
+                        <li><a href="#">Повернення</a></li>
+                        <li><a href="#">Приватність</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-group">
+                    <h6 class="footer-nav-title">Соцмережі</h6>
+                    <ul class="footer-nav-ul">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2025 Aureline. Усі права захищено</p>
+                <p class="footer-copy">Зроблено з ♥ в Україні</p>
             </div>
         </div>
     </footer>
-    
-        <!------------------------ My Scripts ------------------------>
 
     <script src="js/main.js"></script>
 </body>
